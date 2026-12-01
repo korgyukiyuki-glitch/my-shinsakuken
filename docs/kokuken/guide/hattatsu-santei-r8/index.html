@@ -319,6 +319,43 @@
     .app-shots figcaption { font-size: 12px; color: var(--ink-mute); text-align: center; margin-top: 8px; line-height: 1.6; }
     .article p.app-shots-note, .app-shots-note { font-size: 12px; line-height: 1.7; color: var(--ink-mute); text-align: center; margin: 0 0 24px; }
     @media (max-width: 720px) { .app-shots { grid-template-columns: 1fr 1fr; gap: 12px; } }
+      /* 2026-12-01 先生「文字ばかり・行間も狭い」＝画面の例・流れの図・見積書の見本・段落を広く */
+    .article p { line-height: 2.25; margin-bottom: 26px; }
+    .article li { line-height: 2.1; }
+    .app-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 24px 0 8px; }
+    .app-shots.two { grid-template-columns: repeat(2, 1fr); max-width: 620px; margin-left: auto; margin-right: auto; }
+    .app-shots figure { margin: 0; }
+    .app-shots img { width: 100%; height: auto; border: 1px solid var(--hairline); border-radius: 14px; box-shadow: 0 8px 24px rgba(29, 29, 27, 0.08); background: #fff; }
+    .app-shots figcaption { font-size: 12px; color: var(--ink-mute); text-align: center; margin-top: 8px; line-height: 1.6; }
+    .article p.app-shots-note { font-size: 12px; line-height: 1.7; color: var(--ink-mute); text-align: center; margin: 0 0 28px; }
+    @media (max-width: 720px) { .app-shots { grid-template-columns: 1fr 1fr; gap: 12px; } }
+    .flow-steps { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 10px; margin: 24px 0 30px; padding: 0; counter-reset: step; }
+    .article .flow-steps { padding-left: 0; margin-left: 0; }
+    .flow-steps li { position: relative; background: #fff; border: 1px solid var(--hairline); border-top: 3px solid var(--accent); border-radius: 10px; padding: 14px 10px 12px; text-align: center; margin: 0; }
+    .flow-steps li::before { counter-increment: step; content: counter(step); display: block; font-size: 12px; font-weight: 700; color: var(--accent-deep); margin-bottom: 4px; }
+    .flow-steps b { display: block; font-size: 15px; line-height: 1.5; }
+    .flow-steps small { display: block; font-size: 11.5px; color: var(--ink-mute); line-height: 1.6; margin-top: 6px; }
+    .flow-steps li:not(:last-child)::after { content: "›"; position: absolute; right: -9px; top: 50%; transform: translateY(-50%); color: var(--accent); font-size: 18px; font-weight: 700; }
+    @media (max-width: 720px) { .flow-steps { grid-template-columns: 1fr; gap: 8px; } .flow-steps li { text-align: left; padding: 10px 14px; display: flex; gap: 12px; align-items: baseline; } .flow-steps li::before { margin: 0; } .flow-steps b { display: inline; } .flow-steps small { display: inline; margin: 0 0 0 auto; } .flow-steps li:not(:last-child)::after { content: none; } }
+    .sheet { background: #fffdf8; border: 1px solid var(--hairline); border-radius: 6px; box-shadow: 0 10px 28px rgba(29, 29, 27, 0.08); padding: 22px 22px 8px; margin: 24px 0 8px; }
+    .sheet-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--ink); padding-bottom: 8px; margin-bottom: 14px; }
+    .sheet-head b { font-family: var(--font-serif); font-size: 20px; letter-spacing: 0.3em; }
+    .sheet-head span { font-size: 12px; color: var(--ink-mute); }
+    .sheet table.data { margin: 0; }
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 24px 0 28px; }
+    .cards.three { grid-template-columns: repeat(3, 1fr); }
+    .card { background: #fff; border: 1px solid var(--hairline); border-radius: 12px; padding: 18px 18px 14px; }
+    .card .card-icon { font-size: 26px; line-height: 1; margin-bottom: 8px; }
+    .card b { display: block; font-family: var(--font-serif); font-size: 16.5px; margin-bottom: 6px; }
+    .card .card-q { font-size: 13px; color: var(--accent-deep); font-weight: 700; margin-bottom: 8px; }
+    .card ul { margin: 0 0 0 1.1em !important; font-size: 13.5px; line-height: 1.8; color: var(--ink-soft); }
+    .card ul li { margin-bottom: 2px !important; }
+    @media (max-width: 720px) { .cards, .cards.three { grid-template-columns: 1fr; } }
+    .shot-one { max-width: 560px; margin: 24px auto 8px; }
+    .shot-one img { width: 100%; height: auto; border: 1px solid var(--hairline); border-radius: 14px; box-shadow: 0 8px 24px rgba(29, 29, 27, 0.08); background: #fff; }
+    .shot-one figcaption { font-size: 12px; color: var(--ink-mute); text-align: center; margin-top: 8px; line-height: 1.6; }
+    .article h1 .h1-sub { display: block; font-size: 0.6em; line-height: 1.7; color: var(--ink-soft); margin-top: 10px; }
+    .article h1, .article h2, .article h3 { word-break: auto-phrase; text-wrap: pretty; }
   </style>
 </head>
 <body>
@@ -432,7 +469,8 @@
         </table>
       </div>
       <p class="caption">出典：厚生労働省「令和8年度診療報酬改定の概要【歯科】」（資料内 p23・24・51）。1点＝10円。</p>
-      <p>令和6年度までは3項目以上の該当が条件だったため、2項目の該当では管理料を算定できませんでした。令和8年度からは、2項目の該当でも管理料2（50点）を算定できます。なお、令和8年度改定で施設基準が削除された3つの検査（口腔細菌定量検査・咀嚼能力検査・咬合圧検査）に、発達不全症で使う小児口唇閉鎖力検査・舌圧検査は含まれていません。この2つの検査は、令和8年度の告示・通知にも施設基準の定めはありません。</p>
+      <p>令和6年度までは3項目以上の該当が条件だったため、2項目の該当では管理料を算定できませんでした。令和8年度からは、2項目の該当でも管理料2（50点）を算定できます。</p>
+      <p>なお、令和8年度改定で施設基準が削除された3つの検査（口腔細菌定量検査・咀嚼能力検査・咬合圧検査）に、発達不全症で使う小児口唇閉鎖力検査・舌圧検査は含まれていません。この2つの検査は、令和8年度の告示・通知にも施設基準の定めはありません。</p>
 
       <h2 id="kanri">小児口腔機能管理料1・2の違いと算定要件</h2>
       <div class="table-scroll">
@@ -453,6 +491,7 @@
 注3　２については、口腔機能の評価項目において２項目に該当する者に対して、注１に規定する管理をする場合に当該管理料を算定する。<br>
 （令和8年 歯科診療報酬点数表 B000-4-2 小児口腔機能管理料）</blockquote>
 
+      
       <h3>小児口腔機能管理料の算定要件（1・2共通）</h3>
       <ul>
         <li>歯科疾患管理料または歯科特定疾患療養管理料を算定した、口腔機能発達不全症の18歳未満の患者が対象（注1）</li>
@@ -468,11 +507,16 @@
       <h2 id="count">「評価項目」の数え方と、診断との関係</h2>
       <p>管理料1・2を分ける「口腔機能の評価項目」が具体的に何を指すかは、告示・通知には書かれていません。ここでは、診断基準との関係で確実にいえることと、運用上の整理を分けて説明します。</p>
       <h3>確実にいえること：診断基準を満たすことが前提</h3>
-      <p>管理料の対象は「口腔機能発達不全症の18歳未満の患者」です（注1）。そのため、該当項目の数が2つ・3つあっても、<strong>診断基準を満たしていなければ管理料は算定できません</strong>。診断基準は、「食べる機能」「話す機能」のC項目で2つ以上、かつ離乳完了前はC-1〜C-9、離乳完了後はC-1〜C-6を1つ以上含むことです。</p>
+      <p>管理料の対象は「口腔機能発達不全症の18歳未満の患者」です（注1）。そのため、該当項目の数が2つ・3つあっても、<strong>診断基準を満たしていなければ管理料は算定できません</strong>。</p>
+      <p>診断基準は、「食べる機能」「話す機能」のC項目で2つ以上、かつ離乳完了前はC-1〜C-9、離乳完了後はC-1〜C-6を1つ以上含むことです。</p>
       <ul>
         <li>例：離乳完了後で、C-9（構音の障害）とC-10（口唇の閉鎖不全）だけが該当 → 話す機能で2つだが、C-1〜C-6を含まないため診断基準を満たさず、管理料の対象外</li>
         <li>例：離乳完了後で、C-5（咀嚼時間）とC-10が該当 → 診断基準を満たし、該当は2項目なので管理料2</li>
       </ul>
+      <div class="cards" role="group" aria-label="評価項目の数え方の例">
+        <div class="card"><div class="card-icon" aria-hidden="true">✅</div><b>管理料2になる例</b><ul><li>離乳完了後で C-5 と C-10</li><li>診断基準を満たし 該当2項目</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">❌</div><b>対象外になる例</b><ul><li>離乳完了後で C-9 と C-10</li><li>C-1〜C-6 を含まない</li></ul></div>
+      </div>
       <h3>運用上の整理：「その他」の項目と検査欄の扱い</h3>
       <p>チェックリスト（別紙1・別紙2）には、診断の数に入らない「その他」の項目（体格、口呼吸、口蓋扁桃の肥大、いびき、低舌圧など）と、別紙2には口唇閉鎖力検査・舌圧検査の欄があります。これらを管理料1・2を分ける「評価項目」の数に含めるかどうかは、告示・通知・疑義解釈で明示されていません（2026年10月22日時点で確認できた範囲）。</p>
       <div class="note">
@@ -501,17 +545,31 @@
 
       <h2 id="photo">写真撮影の要件</h2>
       <blockquote>患者の成長発達に伴う口腔内等の状況変化の確認を目的として、患者の状態に応じて口腔外又は口腔内カラー写真撮影を行うこと。写真撮影は、当該管理料の初回算定日には必ず実施し、その後は少なくとも当該管理料を３回算定するに当たり１回以上行うものとし、診療録に添付又はデジタル撮影した画像を電子媒体に保存・管理する。<br>（令和8年 B000-4-2 小児口腔機能管理料 通知(3)）</blockquote>
-      <p>管理料を毎月算定する場合、少なくとも3か月に1回は撮影することになります。「基本的な考え方」でも、初回時と少なくとも3か月ごとに顔貌・口腔周囲の写真を撮るとされています。撮影日と算定回数の対応がわかるように記録しておくと、確認がしやすくなります。</p>
+      <p>管理料を毎月算定する場合、少なくとも3か月に1回は撮影することになります。「基本的な考え方」でも、初回時と少なくとも3か月ごとに顔貌・口腔周囲の写真を撮るとされています。</p>
+      <p>撮影日と算定回数の対応がわかるように記録しておくと、確認がしやすくなります。</p>
+      <ol class="flow-steps" aria-label="写真撮影の時期">
+        <li><b>初回算定日</b><small>必ず撮影</small></li>
+        <li><b>管理料3回</b><small>に1回以上</small></li>
+        <li><b>毎月算定なら</b><small>少なくとも3か月に1回</small></li>
+      </ol>
 
       <h2 id="shikan">歯科疾患管理料との関係（90点）</h2>
       <p>小児口腔機能管理料は、歯科疾患管理料（または歯科特定疾患療養管理料）を算定した患者が対象です。歯科疾患管理料は令和8年度に<strong>90点</strong>になり、初診月の100分の80の規定はなくなりました。</p>
+      <ol class="flow-steps" aria-label="歯科疾患管理料の算定">
+        <li><b>1回目</b><small>計画を作成し説明</small></li>
+        <li><b>口腔機能の方針</b><small>計画に含める（通知(5)）</small></li>
+      </ol>
       <ul>
         <li>1回目は、患者等の同意を得て管理計画を作成し、その内容を説明した場合に算定（注1）</li>
         <li>口腔機能の回復もしくは維持・向上または<strong>獲得</strong>を目的とした管理を行う場合は、管理計画に、口腔機能の検査の結果を踏まえた治療方針を含める（通知(5)）</li>
       </ul>
 
-      <h2 id="riha">歯科口腔リハビリテーション料3（口腔機能の発達不全：50点）</h2>
+      <h2 id="riha">歯科口腔リハビリテーション料3（50点）</h2>
       <p>歯科口腔リハビリテーション料3の「1 口腔機能の発達不全を有する18歳未満の患者の場合」（H001-4・<strong>50点</strong>）は、小児口腔機能管理料または歯科疾患在宅療養管理料を算定する患者に、口腔機能の獲得を目的として療養上必要な指導・訓練を行った場合に、<strong>月2回</strong>まで算定します（注1）。</p>
+      <div class="cards" role="group" aria-label="歯科口腔リハビリテーション料3（1）の要点">
+        <div class="card"><div class="card-icon" aria-hidden="true">👤</div><b>対象の患者</b><ul><li>18歳未満・発達不全</li><li>小児口腔機能管理料 または</li><li>歯科疾患在宅療養管理料を算定</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">🗓️</div><b>回数と注意</b><ul><li>月2回まで</li><li>摂食機能療法の日は算定できない</li></ul></div>
+      </div>
       <ul>
         <li>管理計画に基づいて口腔機能の指導・訓練を行い、「基本的な考え方」（令和6年3月）を参考にする（通知(1)）</li>
         <li>摂食機能療法を算定した日は算定できない（注3）</li>
@@ -520,6 +578,11 @@
 
       <h2 id="jicchi">口腔機能実地指導料（46点）の算定要件と施設基準</h2>
       <p>令和8年度に新設された<strong>口腔機能実地指導料（B001-2-2・46点）</strong>は、口腔機能発達不全症と口腔機能低下症の両方が対象です。「口腔機能の発達不全を有する患者に対して行う正常な口腔機能の獲得を目的とした実地指導」が、算定できる指導の1つに挙げられています（通知(1)ア）。</p>
+      <div class="cards three" role="group" aria-label="口腔機能実地指導料の要点">
+        <div class="card"><div class="card-icon" aria-hidden="true">👥</div><b>対象</b><ul><li>発達不全・低下の両方</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">🦷</div><b>誰が・どう</b><ul><li>研修を受けた歯科衛生士</li><li>歯科医師の指示・文書で月1回</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">🏥</div><b>施設基準</b><ul><li>届出が必要</li><li>研修は令和9年5月31日まで経過措置</li></ul></div>
+      </div>
       <ul>
         <li>研修を受けた歯科衛生士が、主治の歯科医師の指示を受けて口腔機能に関する指導を行い、指導内容を文書で提供した場合に、月1回。文書は初回のほか必要に応じて、少なくとも6月に1回以上提供する</li>
         <li>歯科口腔リハビリテーション料3を算定した日に、その指導・訓練と内容が重なる指導をした場合は算定できない</li>
@@ -547,18 +610,27 @@
       </div>
       <p>同じ90点・50点でも、区分の考え方はまったく違います。口腔機能低下症の算定は「<a href="/kokuken/guide/santei-r8/">口腔機能低下症の算定（令和8年度）</a>」で解説しています。</p>
 
-      <h2 id="flow">口腔機能発達不全症の算定の組み立て：診断から継続管理まで</h2>
+      <h2 id="flow">算定の組み立て：診断から継続管理まで</h2>
+      <ol class="flow-steps" aria-label="口腔機能発達不全症の算定の流れ">
+        <li><b>診断の前</b><small>疑いで評価・検査</small></li>
+        <li><b>診断</b><small>C項目2つ以上</small></li>
+        <li><b>初回の算定</b><small>歯管＋管理料1/2・写真</small></li>
+        <li><b>指導・訓練</b><small>リハ3・実地指導</small></li>
+        <li><b>検査・写真</b><small>3月に1回・3回に1回</small></li>
+        <li><b>再評価</b><small>計画を立て直す</small></li>
+      </ol>
       <ol>
         <li><strong>診断の前</strong>：傷病名「口腔機能発達不全症の疑い」で、チェックリストによる評価と、診断を目的とした小児口唇閉鎖力検査・舌圧検査を行う。</li>
-        <li><strong>診断</strong>：食べる・話すのC項目で2つ以上（必須の項目を1つ含む）に該当すれば口腔機能発達不全症。管理計画を作成して患者等の同意を得て、文書で提供する。歯科疾患管理料の管理計画にも、口腔機能の検査結果を踏まえた方針を含める。</li>
+        <li><strong>診断</strong>：食べる・話すのC項目で2つ以上（必須の項目を1つ含む）に該当すれば口腔機能発達不全症。管理計画を作成して患者等の同意を得て、文書で提供する。<br>歯科疾患管理料の管理計画にも、口腔機能の検査結果を踏まえた方針を含める。</li>
         <li><strong>初回の算定</strong>：歯科疾患管理料と、小児口腔機能管理料1または2（評価項目の数で区分）。<strong>初回算定日には写真撮影が必須</strong>。</li>
-        <li><strong>指導・訓練</strong>：歯科口腔リハビリテーション料3（1）を月2回まで。施設基準を届け出た医院は、口腔機能実地指導料（月1回）。同じ日に内容が重なる場合、実地指導料は算定できない。</li>
+        <li><strong>指導・訓練</strong>：歯科口腔リハビリテーション料3（1）を月2回まで。施設基準を届け出た医院は、口腔機能実地指導料（月1回）。<br>同じ日に内容が重なる場合、実地指導料は算定できない。</li>
         <li><strong>検査</strong>：小児口唇閉鎖力検査・舌圧検査は、それぞれ3月に1回まで。</li>
         <li><strong>写真</strong>：管理料3回の算定に1回以上。「基本的な考え方」では少なくとも3か月ごと。</li>
         <li><strong>再評価</strong>：指導・訓練の評価を続け、必要に応じて管理計画を再立案する。改善すれば管理終了（治癒）、改善が乏しい場合は再立案または中止。</li>
       </ol>
       <div class="note">
-        <p>チェックリストで該当はあるものの診断基準に届かず「口腔機能管理中」とした患者は、小児口腔機能管理料の対象になりません（注1）。歯科口腔リハビリテーション料3（1）も、小児口腔機能管理料または歯科疾患在宅療養管理料を算定する患者が対象です。傷病名の整理は「<a href="/kokuken/guide/hattatsu-checklist/#names">傷病名の3段階</a>」をご覧ください。</p>
+        <p>チェックリストで該当はあるものの診断基準に届かず「口腔機能管理中」とした患者は、小児口腔機能管理料の対象になりません（注1）。歯科口腔リハビリテーション料3（1）も、小児口腔機能管理料または歯科疾患在宅療養管理料を算定する患者が対象です。</p>
+      <p>傷病名の整理は「<a href="/kokuken/guide/hattatsu-checklist/#names">傷病名の3段階</a>」をご覧ください。</p>
       </div>
 
       <h2 id="faq">小児口腔機能管理料の算定についてよくある質問</h2>
@@ -568,15 +640,18 @@
       </div>
       <div class="faq-item">
         <h3>チェックリストで2項目該当すれば、小児口腔機能管理料2を算定できますか？</h3>
-        <p>管理料は口腔機能発達不全症の患者が対象なので、まず診断基準を満たしていることが前提です。診断基準は「食べる機能」「話す機能」のC項目で2つ以上、かつ離乳完了前はC-1〜C-9、離乳完了後はC-1〜C-6を1つ以上含むことです。この条件を満たさない2項目（例：話す機能だけで2項目）では、口腔機能発達不全症の診断に至らないため、管理料の対象になりません。</p>
+        <p>管理料は口腔機能発達不全症の患者が対象なので、まず診断基準を満たしていることが前提です。診断基準は「食べる機能」「話す機能」のC項目で2つ以上、かつ離乳完了前はC-1〜C-9、離乳完了後はC-1〜C-6を1つ以上含むことです。</p>
+      <p>この条件を満たさない2項目（例：話す機能だけで2項目）では、口腔機能発達不全症の診断に至らないため、管理料の対象になりません。</p>
       </div>
       <div class="faq-item">
         <h3>小児口唇閉鎖力検査と舌圧検査に施設基準の届出は必要ですか？</h3>
-        <p>令和8年度の告示（D011-4、D012）の注と通知には、施設基準に関する定めはありません。いずれも3月に1回に限り算定します。点数は小児口唇閉鎖力検査が100点、舌圧検査が140点です。</p>
+        <p>令和8年度の告示（D011-4、D012）の注と通知には、施設基準に関する定めはありません。いずれも3月に1回に限り算定します。</p>
+      <p>点数は小児口唇閉鎖力検査が100点、舌圧検査が140点です。</p>
       </div>
       <div class="faq-item">
         <h3>「口腔機能管理中」の患者に小児口腔機能管理料は算定できますか？</h3>
-        <p>できません。小児口腔機能管理料は口腔機能発達不全症の18歳未満の患者が対象です（告示 B000-4-2 注1）。確定診断に至らず「口腔機能管理中」とした患者は対象になりません。</p>
+        <p>できません。小児口腔機能管理料は口腔機能発達不全症の18歳未満の患者が対象です（告示 B000-4-2 注1）。</p>
+      <p>確定診断に至らず「口腔機能管理中」とした患者は対象になりません。</p>
       </div>
       <div class="faq-item">
         <h3>写真撮影はいつ必要ですか？</h3>
@@ -584,7 +659,8 @@
       </div>
       <div class="faq-item">
         <h3>口腔機能低下症の管理料と、区分の考え方は同じですか？</h3>
-        <p>違います。口腔機能管理料（低下症）は、指定の5つの検査のいずれかを実施したかどうかで1・2を分けます。小児口腔機能管理料は、口腔機能の評価項目に該当する数（3項目以上か2項目か）で1・2を分けます。</p>
+        <p>違います。口腔機能管理料（低下症）は、指定の5つの検査のいずれかを実施したかどうかで1・2を分けます。</p>
+      <p>小児口腔機能管理料は、口腔機能の評価項目に該当する数（3項目以上か2項目か）で1・2を分けます。</p>
       </div>
       <div class="faq-item">
         <h3>口腔機能実地指導料の研修は、発達不全症と低下症で別々に受けてもよいですか？</h3>
@@ -595,7 +671,8 @@
       <div class="app-box">
         <img src="/kokuken/img/icon.png" alt="口腔機能管理くんのアイコン" width="64" height="64" loading="lazy">
         <div>
-          <p>「口腔機能管理くん」は、歯科医院向けの口腔機能管理アプリです。チェックリストの該当項目を記録すると、項目数を集計し、評価の結果に応じて関係する保険算定項目と点数の目安をアプリ内に表示します。経過写真を記録している患者さんは、前回の撮影から3か月たつとホーム画面の一覧に表示され、管理計画書はPDFで作成できます。写真の表示は撮影済みの患者さんの経過期間を知らせるもので、初回の撮影や算定回数にもとづく撮影の要件は別に確認してください。</p>
+          <p>「口腔機能管理くん」は、歯科医院向けの口腔機能管理アプリです。チェックリストの該当項目を記録すると、項目数を集計し、評価の結果に応じて関係する保険算定項目と点数の目安をアプリ内に表示します。</p>
+      <p>経過写真を記録している患者さんは、前回の撮影から3か月たつとホーム画面の一覧に表示され、管理計画書はPDFで作成できます。写真の表示は撮影済みの患者さんの経過期間を知らせるもので、初回の撮影や算定回数にもとづく撮影の要件は別に確認してください。</p>
           <p class="small">iPhone・iPad・Android 対応／月額1,000円・年額9,800円（税込）、すべてのプランに1か月の無料トライアル。※ 記録と書類作成を支援するアプリで、医療機器ではありません。診断は歯科医師が行い、算定の可否は各医院でご確認ください。</p>
           <a href="/kokuken/" class="btn-lp">口腔機能管理くんの詳細を見る</a>
         </div>

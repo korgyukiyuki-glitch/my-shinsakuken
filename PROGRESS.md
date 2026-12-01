@@ -577,3 +577,7 @@ docs/kokuken/guide/kiroku-yoshi/index.html
 ## 2026-12-01 15:10
 docs/kokuken/guide/hattatsu-checklist/index.html
 docs/kokuken/guide/kouku-kinou-teikasho/index.html
+
+## 2026-12-01 15:11
+docs/kokuken/guide/hattatsu-santei-r8/index.html
+docs/kokuken/guide/santei-r8/index.html

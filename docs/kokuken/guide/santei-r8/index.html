@@ -304,6 +304,43 @@
     .app-shots figcaption { font-size: 12px; color: var(--ink-mute); text-align: center; margin-top: 8px; line-height: 1.6; }
     .article p.app-shots-note, .app-shots-note { font-size: 12px; line-height: 1.7; color: var(--ink-mute); text-align: center; margin: 0 0 24px; }
     @media (max-width: 720px) { .app-shots { grid-template-columns: 1fr 1fr; gap: 12px; } }
+      /* 2026-12-01 先生「文字ばかり・行間も狭い」＝画面の例・流れの図・見積書の見本・段落を広く */
+    .article p { line-height: 2.25; margin-bottom: 26px; }
+    .article li { line-height: 2.1; }
+    .app-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 24px 0 8px; }
+    .app-shots.two { grid-template-columns: repeat(2, 1fr); max-width: 620px; margin-left: auto; margin-right: auto; }
+    .app-shots figure { margin: 0; }
+    .app-shots img { width: 100%; height: auto; border: 1px solid var(--hairline); border-radius: 14px; box-shadow: 0 8px 24px rgba(29, 29, 27, 0.08); background: #fff; }
+    .app-shots figcaption { font-size: 12px; color: var(--ink-mute); text-align: center; margin-top: 8px; line-height: 1.6; }
+    .article p.app-shots-note { font-size: 12px; line-height: 1.7; color: var(--ink-mute); text-align: center; margin: 0 0 28px; }
+    @media (max-width: 720px) { .app-shots { grid-template-columns: 1fr 1fr; gap: 12px; } }
+    .flow-steps { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 10px; margin: 24px 0 30px; padding: 0; counter-reset: step; }
+    .article .flow-steps { padding-left: 0; margin-left: 0; }
+    .flow-steps li { position: relative; background: #fff; border: 1px solid var(--hairline); border-top: 3px solid var(--accent); border-radius: 10px; padding: 14px 10px 12px; text-align: center; margin: 0; }
+    .flow-steps li::before { counter-increment: step; content: counter(step); display: block; font-size: 12px; font-weight: 700; color: var(--accent-deep); margin-bottom: 4px; }
+    .flow-steps b { display: block; font-size: 15px; line-height: 1.5; }
+    .flow-steps small { display: block; font-size: 11.5px; color: var(--ink-mute); line-height: 1.6; margin-top: 6px; }
+    .flow-steps li:not(:last-child)::after { content: "›"; position: absolute; right: -9px; top: 50%; transform: translateY(-50%); color: var(--accent); font-size: 18px; font-weight: 700; }
+    @media (max-width: 720px) { .flow-steps { grid-template-columns: 1fr; gap: 8px; } .flow-steps li { text-align: left; padding: 10px 14px; display: flex; gap: 12px; align-items: baseline; } .flow-steps li::before { margin: 0; } .flow-steps b { display: inline; } .flow-steps small { display: inline; margin: 0 0 0 auto; } .flow-steps li:not(:last-child)::after { content: none; } }
+    .sheet { background: #fffdf8; border: 1px solid var(--hairline); border-radius: 6px; box-shadow: 0 10px 28px rgba(29, 29, 27, 0.08); padding: 22px 22px 8px; margin: 24px 0 8px; }
+    .sheet-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--ink); padding-bottom: 8px; margin-bottom: 14px; }
+    .sheet-head b { font-family: var(--font-serif); font-size: 20px; letter-spacing: 0.3em; }
+    .sheet-head span { font-size: 12px; color: var(--ink-mute); }
+    .sheet table.data { margin: 0; }
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 24px 0 28px; }
+    .cards.three { grid-template-columns: repeat(3, 1fr); }
+    .card { background: #fff; border: 1px solid var(--hairline); border-radius: 12px; padding: 18px 18px 14px; }
+    .card .card-icon { font-size: 26px; line-height: 1; margin-bottom: 8px; }
+    .card b { display: block; font-family: var(--font-serif); font-size: 16.5px; margin-bottom: 6px; }
+    .card .card-q { font-size: 13px; color: var(--accent-deep); font-weight: 700; margin-bottom: 8px; }
+    .card ul { margin: 0 0 0 1.1em !important; font-size: 13.5px; line-height: 1.8; color: var(--ink-soft); }
+    .card ul li { margin-bottom: 2px !important; }
+    @media (max-width: 720px) { .cards, .cards.three { grid-template-columns: 1fr; } }
+    .shot-one { max-width: 560px; margin: 24px auto 8px; }
+    .shot-one img { width: 100%; height: auto; border: 1px solid var(--hairline); border-radius: 14px; box-shadow: 0 8px 24px rgba(29, 29, 27, 0.08); background: #fff; }
+    .shot-one figcaption { font-size: 12px; color: var(--ink-mute); text-align: center; margin-top: 8px; line-height: 1.6; }
+    .article h1 .h1-sub { display: block; font-size: 0.6em; line-height: 1.7; color: var(--ink-soft); margin-top: 10px; }
+    .article h1, .article h2, .article h3 { word-break: auto-phrase; text-wrap: pretty; }
   </style>
 </head>
 <body>
@@ -454,10 +491,16 @@
 
       <h2 id="month">口腔機能管理料1は、検査をしない月も算定できるか</h2>
       <p>注2が定めている条件は「いずれかを<strong>実施した</strong>口腔機能低下症の<strong>患者</strong>」で、「検査を実施した月」ではありません。注1は「月１回に限り算定する」とし、通知(1)〜(4)にも、その月に検査することを求める記載はありません。</p>
+      <div class="cards" role="group" aria-label="管理料1と検査の回数">
+        <div class="card"><div class="card-icon" aria-hidden="true">📅</div><b>口腔機能管理料1</b><div class="card-q">月1回</div><ul><li>条件は「検査を実施した患者」</li><li>文言上は検査をしない月も読める</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">🔬</div><b>指定の検査</b><div class="card-q">各3月に1回まで</div><ul><li>算定できる頻度の上限</li><li>管理料1を続ける条件ではない</li></ul></div>
+      </div>
       <p>そのため、<strong>文言の上では、指定の検査を実施した患者には、検査をしない月も管理料1を月1回算定できる</strong>と読めます。検査そのものは、それぞれ3月に1回が上限です。</p>
       <div class="note">
-        <p>ただし、最後の検査からいつまで「実施した患者」として扱えるか（期限）は、告示にも通知にも書かれていません。疑義解釈についても、この記事の執筆時点では該当する問答を確認できていません。<!-- 要確認：令和8年度の疑義解釈（その1以降）に、管理料1の「実施した患者」の期限に関する問答があるか。2026-10-21時点で未確認（厚生局PDFを取得できず） --></p>
-        <p>検査の間隔は、患者の状態と管理計画に基づいて判断します。日本歯科医学会の資料では、再評価は概ね6か月ごと、咬合力・舌圧・咀嚼能力は必要に応じて3か月ごとの検査が示されています。各検査の「3月に1回」は算定できる頻度の上限であり、管理料1を続けるための条件を示したものではありません。長い間検査をしていない患者の扱いは、地域の審査の考え方を確認してください。</p>
+        <p>ただし、最後の検査からいつまで「実施した患者」として扱えるか（期限）は、告示にも通知にも書かれていません。疑義解釈についても、この記事の執筆時点では該当する問答を確認できていません。</p>
+      <p><!-- 要確認：令和8年度の疑義解釈（その1以降）に、管理料1の「実施した患者」の期限に関する問答があるか。2026-10-21時点で未確認（厚生局PDFを取得できず） --></p>
+        <p>検査の間隔は、患者の状態と管理計画に基づいて判断します。日本歯科医学会の資料では、再評価は概ね6か月ごと、咬合力・舌圧・咀嚼能力は必要に応じて3か月ごとの検査が示されています。</p>
+      <p>各検査の「3月に1回」は算定できる頻度の上限であり、管理料1を続けるための条件を示したものではありません。長い間検査をしていない患者の扱いは、地域の審査の考え方を確認してください。</p>
       </div>
 
       <h2 id="exam">口腔機能低下症の精密検査の点数と算定頻度</h2>
@@ -486,6 +529,11 @@
 
       <h2 id="shikan">歯科疾患管理料との関係（90点）</h2>
       <p>口腔機能管理料は、歯科疾患管理料（または歯科特定疾患療養管理料）を算定した患者が対象です。歯科疾患管理料は令和8年度に<strong>90点</strong>になり、初診月の100分の80の規定はなくなりました。</p>
+      <ol class="flow-steps" aria-label="歯科疾患管理料の算定">
+        <li><b>1回目</b><small>計画を作成し説明</small></li>
+        <li><b>2回目以降</b><small>翌月以降 月1回</small></li>
+        <li><b>口腔機能の方針</b><small>計画に含める（通知(5)）</small></li>
+      </ol>
       <ul>
         <li>1回目：患者等の同意を得て管理計画を作成し、その内容を説明した場合に算定（注1）</li>
         <li>2回目以降：1回目を算定した月の翌月以降、継続的な管理と療養上必要な指導を行ったときに月1回（注2）</li>
@@ -494,6 +542,11 @@
 
       <h2 id="jicchi">口腔機能実地指導料（46点）の算定要件と施設基準</h2>
       <p>令和8年度改定前（令和8年5月診療分まで）は歯科衛生実地指導料の加算だった歯科衛生士による口腔機能の指導が、令和8年度に<strong>口腔機能実地指導料（B001-2-2・46点）</strong>として独立しました。口腔機能指導加算は削除されています。</p>
+      <div class="cards three" role="group" aria-label="口腔機能実地指導料の要点">
+        <div class="card"><div class="card-icon" aria-hidden="true">👥</div><b>対象</b><ul><li>発達不全・低下の患者</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">🦷</div><b>誰が・どう</b><ul><li>研修を受けた歯科衛生士</li><li>歯科医師の指示・文書で月1回</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">🏥</div><b>施設基準</b><ul><li>研修1名以上・時間とユニット</li><li>処遇改善の取り組み</li></ul></div>
+      </div>
       <h3>算定要件</h3>
       <ul>
         <li>対象：口腔機能の発達不全を有する患者、または口腔機能の低下を来している患者</li>
@@ -507,29 +560,43 @@
         <li>口腔機能発達不全症・口腔機能低下症の実地指導に関する研修（入院患者や在宅・施設療養患者への対応を含む）を受けた歯科衛生士が1名以上いる</li>
         <li>口腔機能実地指導を行う時間を定め、その時間に使う歯科用ユニットを確保している</li>
         <li>指導を行う歯科衛生士の処遇改善に取り組んでいる</li>
-        <li><strong>研修の要件は、令和9年5月31日までの間は満たしているものとみなされます</strong>（改定概要では「1年間の経過措置」）。この間の届出では、様式17の4に受講歴の代わりに受講予定である旨を記載すればよく、令和9年6月診療分以降も算定する場合は、受講歴を記載して再度届け出ます。受講が認められなかった場合や中断する場合は、遅滞なく届出を辞退します（令和8年度 疑義解釈その1 歯科 問8）</li>
+        <li><strong>研修の要件は、令和9年5月31日までの間は満たしているものとみなされます</strong>（改定概要では「1年間の経過措置」）。この間の届出では、様式17の4に受講歴の代わりに受講予定である旨を記載すればよく、令和9年6月診療分以降も算定する場合は、受講歴を記載して再度届け出ます。<br>受講が認められなかった場合や中断する場合は、遅滞なく届出を辞退します（令和8年度 疑義解釈その1 歯科 問8）</li>
       </ul>
 
-      <h2 id="riha">歯科口腔リハビリテーション料3（口腔機能の低下：50点）</h2>
+      <h2 id="riha">歯科口腔リハビリテーション料3（50点）</h2>
       <p>歯科口腔リハビリテーション料3の「2 口腔機能の低下を来している患者の場合」（H001-4・50点）は、口腔機能管理料または歯科疾患在宅療養管理料を算定する患者に、口腔機能の回復または維持を目的として療養上必要な指導・訓練を行った場合に、<strong>月2回</strong>まで算定します（注2）。摂食機能療法を算定した日は算定できず（注3）、指導・訓練内容の要点を診療録に記載します。</p>
+      <div class="cards" role="group" aria-label="歯科口腔リハビリテーション料3（2）の要点">
+        <div class="card"><div class="card-icon" aria-hidden="true">👤</div><b>対象の患者</b><ul><li>口腔機能管理料 または</li><li>歯科疾患在宅療養管理料を算定</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">🗓️</div><b>回数と注意</b><ul><li>月2回まで</li><li>摂食機能療法の日は算定できない</li></ul></div>
+      </div>
 
-      <h2 id="flow">口腔機能低下症の算定の組み立て：診断から継続管理まで</h2>
+      <h2 id="flow">算定の組み立て：診断から継続管理まで</h2>
+      <ol class="flow-steps" aria-label="口腔機能低下症の算定の流れ">
+        <li><b>診断の前</b><small>疑いで精密検査</small></li>
+        <li><b>診断</b><small>3項目以上・計画</small></li>
+        <li><b>毎月の管理</b><small>歯管＋管理料1/2</small></li>
+        <li><b>指導・訓練</b><small>リハ3・実地指導</small></li>
+        <li><b>検査</b><small>各3月に1回まで</small></li>
+        <li><b>再評価</b><small>概ね6か月ごと</small></li>
+      </ol>
       <ol>
         <li><strong>診断の前</strong>：傷病名「口腔機能低下症の疑い」で、診断を目的に精密検査を行う。専用機器の検査（指定の5検査）を行ったかどうかが、後の管理料の区分に関わる。</li>
-        <li><strong>診断</strong>：7項目中3項目以上の該当で口腔機能低下症。管理計画を作成して患者等の同意を得て、文書で提供する。歯科疾患管理料の管理計画にも、口腔機能の検査結果を踏まえた方針を含める。</li>
+        <li><strong>診断</strong>：7項目中3項目以上の該当で口腔機能低下症。管理計画を作成して患者等の同意を得て、文書で提供する。<br>歯科疾患管理料の管理計画にも、口腔機能の検査結果を踏まえた方針を含める。</li>
         <li><strong>毎月の管理（外来の例）</strong>：歯科疾患管理料（月1回）と、口腔機能管理料1または2（月1回）。指定の検査を実施した患者は管理料1、それ以外は管理料2。</li>
-        <li><strong>指導・訓練</strong>：歯科口腔リハビリテーション料3（月2回まで）。施設基準を届け出た医院は、口腔機能実地指導料（月1回）。同じ日に内容が重なる場合、実地指導料は算定できない。</li>
+        <li><strong>指導・訓練</strong>：歯科口腔リハビリテーション料3（月2回まで）。施設基準を届け出た医院は、口腔機能実地指導料（月1回）。<br>同じ日に内容が重なる場合、実地指導料は算定できない。</li>
         <li><strong>検査</strong>：指定の検査はそれぞれ3月に1回まで。咀嚼能力検査と咬合圧検査は、3月以内に両方は算定できない。</li>
         <li><strong>再評価</strong>：「基本的な考え方」では、概ね6か月ごとに精密検査で再評価し、管理計画書を作成・交付する。</li>
       </ol>
       <div class="note">
-        <p>検査の結果が3項目に届かず「口腔機能管理中」とした患者は、口腔機能管理料の対象になりません（管理料は口腔機能低下症の患者が対象・注1）。歯科口腔リハビリテーション料3（2）も、口腔機能管理料または歯科疾患在宅療養管理料を算定する患者が対象です。傷病名の整理は「<a href="/kokuken/guide/kouku-kinou-teikasho/#names">傷病名の3段階</a>」をご覧ください。</p>
+        <p>検査の結果が3項目に届かず「口腔機能管理中」とした患者は、口腔機能管理料の対象になりません（管理料は口腔機能低下症の患者が対象・注1）。歯科口腔リハビリテーション料3（2）も、口腔機能管理料または歯科疾患在宅療養管理料を算定する患者が対象です。</p>
+      <p>傷病名の整理は「<a href="/kokuken/guide/kouku-kinou-teikasho/#names">傷病名の3段階</a>」をご覧ください。</p>
       </div>
 
       <h2 id="faq">口腔機能管理料の算定についてよくある質問</h2>
       <div class="faq-item">
         <h3>口腔機能管理料1と2の違いは何ですか？</h3>
-        <p>管理料1（90点）は、口腔細菌定量検査2・咀嚼能力検査1・咬合圧検査1・口腔粘膜湿潤度検査・舌圧検査のいずれかを実施した口腔機能低下症の患者が対象です。管理料2（50点）は、それ以外の口腔機能低下症の患者が対象です。どちらも月1回に限り算定します（告示 B000-4-3 注1〜3）。</p>
+        <p>管理料1（90点）は、口腔細菌定量検査2・咀嚼能力検査1・咬合圧検査1・口腔粘膜湿潤度検査・舌圧検査のいずれかを実施した口腔機能低下症の患者が対象です。管理料2（50点）は、それ以外の口腔機能低下症の患者が対象です。</p>
+      <p>どちらも月1回に限り算定します（告示 B000-4-3 注1〜3）。</p>
       </div>
       <div class="faq-item">
         <h3>機器を使わない検査だけで診断した患者は、管理料1と2のどちらですか？</h3>
@@ -541,14 +608,16 @@
       </div>
       <div class="faq-item">
         <h3>口腔機能実地指導料の研修はいつまでに受ければよいですか？</h3>
-        <p>研修を受講した歯科衛生士の配置の要件は、令和9年5月31日までの間は満たしているものとみなされます。この間の届出では、様式17の4に受講歴の代わりに「令和9年5月までに受講予定である旨」を記載すればよいとされています。令和9年6月診療分以降も算定する場合は、受講歴を記載したうえで、あらためて施設基準の届出が必要です。受講が認められなかった場合や受講を中断する場合は、遅滞なく届出を辞退します（令和8年度 疑義解釈その1 歯科 問8）。</p>
+        <p>研修を受講した歯科衛生士の配置の要件は、令和9年5月31日までの間は満たしているものとみなされます。この間の届出では、様式17の4に受講歴の代わりに「令和9年5月までに受講予定である旨」を記載すればよいとされています。</p>
+      <p>令和9年6月診療分以降も算定する場合は、受講歴を記載したうえで、あらためて施設基準の届出が必要です。受講が認められなかった場合や受講を中断する場合は、遅滞なく届出を辞退します（令和8年度 疑義解釈その1 歯科 問8）。</p>
       </div>
 
       <h2 id="app">算定の目安と管理計画書をアプリで確認する</h2>
       <div class="app-box">
         <img src="/kokuken/img/icon.png" alt="口腔機能管理くんのアイコン" width="64" height="64" loading="lazy">
         <div>
-          <p>「口腔機能管理くん」は、歯科医院向けの口腔機能管理アプリです。7項目の検査結果を記録すると、学会の基準値に照らして該当項目を集計し、評価の結果に応じて関係する保険算定項目と点数の目安をアプリ内に表示します。管理計画書はPDFで作成でき、前回の検査から期間がたった患者さんはホーム画面に一覧で表示されます。</p>
+          <p>「口腔機能管理くん」は、歯科医院向けの口腔機能管理アプリです。7項目の検査結果を記録すると、学会の基準値に照らして該当項目を集計し、評価の結果に応じて関係する保険算定項目と点数の目安をアプリ内に表示します。</p>
+      <p>管理計画書はPDFで作成でき、前回の検査から期間がたった患者さんはホーム画面に一覧で表示されます。</p>
           <p class="small">iPhone・iPad・Android 対応／月額1,000円・年額9,800円（税込）、すべてのプランに1か月の無料トライアル。※ 記録と書類作成を支援するアプリで、医療機器ではありません。診断は歯科医師が行い、算定の可否は各医院でご確認ください。</p>
           <a href="/kokuken/" class="btn-lp">口腔機能管理くんの詳細を見る</a>
         </div>
