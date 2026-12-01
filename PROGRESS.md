@@ -550,3 +550,6 @@ docs/subkarte/guide/jihi-mitsumori-doui/img/deals.jpg
 docs/subkarte/guide/jihi-mitsumori-doui/index.html
 tools/guide_check.py
 tools/pre-commit
+
+## 2026-12-01 14:49
+tools/hooks/pre-commit
