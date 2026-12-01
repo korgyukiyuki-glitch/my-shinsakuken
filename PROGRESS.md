@@ -569,3 +569,7 @@ docs/subkarte/guide/jihi-mitsumori-doui/index.html
 ## 2026-12-01 15:08
 docs/kokuken/guide/app-erabikata/index.html
 docs/kokuken/guide/kouku-kinou-kanri/index.html
+
+## 2026-12-01 15:09
+docs/kokuken/guide/kijunchi/index.html
+docs/kokuken/guide/kiroku-yoshi/index.html
