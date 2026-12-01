@@ -581,3 +581,9 @@ docs/kokuken/guide/kouku-kinou-teikasho/index.html
 ## 2026-12-01 15:11
 docs/kokuken/guide/hattatsu-santei-r8/index.html
 docs/kokuken/guide/santei-r8/index.html
+
+## 2026-12-01 15:12
+docs/otasuke/guide/hajimekata/index.html
+docs/otasuke/guide/route-kimekata/index.html
+docs/otasuke/guide/setsumeisho/index.html
+docs/otasuke/guide/yoyaku-ireru/index.html
