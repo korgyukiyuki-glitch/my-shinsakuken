@@ -591,3 +591,6 @@ docs/otasuke/guide/yoyaku-ireru/index.html
 ## 2026-12-01 16:36
 docs/subkarte/guide/jihi-mitsumori-doui/index.html
 tools/hooks/pre-commit
+
+## 2026-12-01 18:15
+docs/subkarte/guide/mitsumori-tsukaikata/img/21_sign.jpg
