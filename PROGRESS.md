@@ -558,3 +558,10 @@ tools/hooks/pre-commit
 docs/subkarte/guide/kakikata/index.html
 docs/subkarte/guide/mitsumori-tsukaikata/index.html
 docs/subkarte/guide/subkarte-towa/index.html
+
+## 2026-12-01 15:05
+docs/kokuken/guide/exam7-haishi-go/index.html
+docs/kokuken/guide/hajimekata/index.html
+docs/kokuken/guide/hattatsu-tsukaikata/index.html
+docs/kokuken/guide/kokin-tsukaikata/index.html
+docs/subkarte/guide/jihi-mitsumori-doui/index.html
