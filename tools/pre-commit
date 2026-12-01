@@ -1,0 +1,8 @@
+#!/bin/sh
+# Guide-page readability gate (tools/guide_check.py). Install: cp tools/pre-commit .git/hooks/pre-commit
+# Blocks a commit when a staged guide page breaks the 5 rules (行間・題名・改行・画像・文字だけにしない).
+# Escape hatch only for wording fixes on frozen pages (MAGI 23 A6): GUIDE_CHECK_SKIP=1 git commit ...
+files=$(git diff --cached --name-only --diff-filter=ACM | grep -E '^docs/[^/]+/guide/[^/]+/index\.html$')
+[ -z "$files" ] && exit 0
+if [ "$GUIDE_CHECK_SKIP" = "1" ]; then echo "guide_check: skipped by GUIDE_CHECK_SKIP=1"; exit 0; fi
+python3 tools/guide_check.py $files || { echo "\n読みやすさの検査に通りません。直してからコミットしてください（tools/guide_check.py）。"; exit 1; }

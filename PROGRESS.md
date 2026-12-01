@@ -543,3 +543,10 @@ docs/subkarte/index.html
 
 ## 2026-12-01 14:46
 docs/subkarte/guide/jihi-mitsumori-doui/index.html
+
+## 2026-12-01 14:49
+docs/subkarte/guide/jihi-mitsumori-doui/img/compare.jpg
+docs/subkarte/guide/jihi-mitsumori-doui/img/deals.jpg
+docs/subkarte/guide/jihi-mitsumori-doui/index.html
+tools/guide_check.py
+tools/pre-commit

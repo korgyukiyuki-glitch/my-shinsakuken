@@ -201,7 +201,8 @@
     .article h1 .h1-sub { display: block; font-size: 0.6em; line-height: 1.7; color: var(--ink-soft); margin-top: 10px; }
     .article h1, .article h2, .article h3 { word-break: auto-phrase; text-wrap: pretty; }
     /* 2026-12-01 先生「文字ばかり・行間も狭い」＝画面の例・流れの図・見積書の見本・段落を広く */
-    .article p { margin-bottom: 22px; }
+    .article p { line-height: 2.25; margin-bottom: 26px; }
+    .article li { line-height: 2.1; }
     .app-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 24px 0 8px; }
     .app-shots.two { grid-template-columns: repeat(2, 1fr); max-width: 620px; margin-left: auto; margin-right: auto; }
     .app-shots figure { margin: 0; }
@@ -222,6 +223,18 @@
     .sheet-head b { font-family: var(--serif); font-size: 20px; letter-spacing: 0.3em; }
     .sheet-head span { font-size: 12px; color: var(--ink-faint); }
     .sheet table.data { margin: 0; }
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 24px 0 28px; }
+    .cards.three { grid-template-columns: repeat(3, 1fr); }
+    .card { background: var(--white); border: 1px solid var(--rule); border-radius: 12px; padding: 18px 18px 14px; }
+    .card .card-icon { font-size: 26px; line-height: 1; margin-bottom: 8px; }
+    .card b { display: block; font-family: var(--serif); font-size: 16.5px; margin-bottom: 6px; }
+    .card .card-q { font-size: 13px; color: var(--rose-deep); font-weight: 700; margin-bottom: 8px; }
+    .card ul { margin: 0 0 0 1.1em !important; font-size: 13.5px; line-height: 1.8; color: var(--ink-soft); }
+    .card ul li { margin-bottom: 2px !important; }
+    @media (max-width: 720px) { .cards, .cards.three { grid-template-columns: 1fr; } }
+    .shot-one { max-width: 560px; margin: 24px auto 8px; }
+    .shot-one img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 14px; box-shadow: 0 8px 24px rgba(29, 29, 27, 0.08); background: #fff; }
+    .shot-one figcaption { font-size: 12px; color: var(--ink-faint); text-align: center; margin-top: 8px; line-height: 1.6; }
     .note { background: var(--white); border: 1px solid var(--rule); border-left: 3px solid var(--rose); border-radius: 4px; padding: 14px 18px; margin: 0 0 20px; }
     .note p { font-size: 14px; margin: 0; }
     .note p + p { margin-top: 8px; }
@@ -293,7 +306,7 @@
       </nav>
 
       <p class="kicker">GUIDE — 歯科の見積もり・見積書・同意書</p>
-      <h1>歯科の見積もり・見積書の作り方（医院向け）<span class="h1-sub">──自費診療の記入例・渡し方と、同意書の書き方・保管</span></h1>
+      <h1>歯科の見積もり・見積書の作り方<span class="h1-sub">医院向け｜自費診療の記入例と渡し方、同意書の書き方と保管</span></h1>
       <div class="byline">
         <span><strong>執筆・監修：歯科医師 和泉龍之介（Medical Craft Lab）</strong></span>
         <span>公開日 <time datetime="2026-10-24">2026年10月24日</time></span>
@@ -325,7 +338,7 @@
           <li><a href="#rei">見積もりの記入例と、渡し方</a></li>
           <li><a href="#doui">同意書に書く項目</a></li>
           <li><a href="#flow">説明の流れと、TC・受付との役割分担</a></li>
-          <li><a href="#law">歯科で見落としやすい法令（特商法・消費者契約法・広告規制）</a></li>
+          <li><a href="#law">見落としやすい3つの法令</a></li>
           <li><a href="#hokan">保管：診療録とは別の院内書類として</a></li>
           <li><a href="#faq">よくある質問</a></li>
         </ol>
@@ -334,6 +347,10 @@
       <h2 id="why">自費診療に見積書と同意書が要る理由</h2>
       <p>保険診療では、何をして、いくら負担してもらうかが診療報酬の点数と一部負担金の割合で決まっています。自費診療（自由診療）にはそれがなく、<strong>治療の内容も費用も医院ごとに違います</strong>。</p>
       <p>「何を、いくらで、どこまでやるのか」を書面にしないと、患者さんは比較も検討もできず、あとから「聞いていた話と違う」という食い違いが起きやすくなります。</p>
+      <div class="cards" role="group" aria-label="見積書と同意書の役割の違い">
+        <div class="card"><div class="card-icon" aria-hidden="true">🧾</div><b>見積書</b><div class="card-q">何に、いくらかかるか</div><ul><li>家に持ち帰って家族と相談する</li><li>ほかの案や保険の方法と比べる</li><li>含むもの・含まないものが分かる</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">✍️</div><b>同意書</b><div class="card-q">何を説明し、何に同意したか</div><ul><li>代わりの治療・限界・リスクの記録</li><li>質問の機会があったことの記録</li><li>説明の抜けを防ぐチェックリスト</li></ul></div>
+      </div>
       <p>説明そのものについては、医療法に次の規定があります。</p>
       <blockquote>医師、歯科医師、薬剤師、看護師その他の医療の担い手は、医療を提供するに当たり、適切な説明を行い、医療を受ける者の理解を得るよう努めなければならない。（医療法 第1条の4第2項）</blockquote>
       <p>この条文は、書面の様式や署名の取り方を定めているわけではありません。見積書と同意書は、この「適切な説明を行い、理解を得る」過程を形にし、<strong>院内の記録として「説明して同意を得たこと」を残す</strong>ための書類だと位置づけると、何を書くべきかがはっきりします。</p>
@@ -438,6 +455,10 @@
         </table>
       </div>
       <p class="caption">書き方を示すための架空の例です。見積もりの対象は案1で、案2は比べるための参考です。有効期限や支払い方法の値も例で、決めるのは医院です。</p>
+      <figure class="shot-one">
+        <a href="img/compare.jpg" target="_blank" rel="noopener"><img src="img/compare.jpg" alt="2つの案を左右に並べて患者さんに見せる画面。それぞれに歯式の図と明細。金額はぼかしてある" width="758" height="400" loading="lazy"></a>
+        <figcaption>案を左右に並べて、歯式の図と一緒に見せる画面（歯科サブカルテ&amp;コンサルくん・金額はぼかしています）</figcaption>
+      </figure>
       <h3>見積もりを渡すとき</h3>
       <p>その場で決めなくてよいことを、はっきり伝えます。たとえば「今日は決めなくて大丈夫です。ご家族とも相談してみてください」と添えます。</p>
       <p>保険の案を並べた理由も、一言伝えます。たとえば「保険で行える方法もあるので、両方を並べています」と言うと、比べる目で読んでもらえます。</p>
@@ -494,6 +515,10 @@
       <h3>3. 検討の時間</h3>
       <p>家族と相談したり、他院の意見を聞いたりする時間です。この間の問い合わせは TC や受付が受け、医学的な内容は歯科医師に回します。</p>
       <p>検討中の患者さんが誰で、いつ見積もりを渡したかを一覧で追えるようにしておくと、連絡の抜けを防ぐ助けになります。</p>
+      <figure class="shot-one">
+        <a href="img/deals.jpg" target="_blank" rel="noopener"><img src="img/deals.jpg" alt="見積もりの状況の画面。提示済み・検討中の見積もりが並び、それぞれに成約・検討中・見送りのボタン。金額はぼかしてある" width="758" height="712" loading="lazy"></a>
+        <figcaption>検討中の見積もりを一覧で追う画面（歯科サブカルテ&amp;コンサルくん・患者は架空・金額はぼかしています）</figcaption>
+      </figure>
       <h3>4. 同意</h3>
       <p>治療を受けると決まったら、同意書の項目に沿って歯科医師がもう一度説明し、質問に答えてから署名をもらいます。見積書から時間が空いている場合は、金額や内容が変わっていないかを確認し、変わっていれば作り直します。</p>
       <h3>5. 治療計画</h3>
@@ -520,9 +545,18 @@
           </tbody>
         </table>
       </div>
+      <figure class="shot-one">
+        <a href="/subkarte/guide/mitsumori-tsukaikata/img/15_staff.jpg" target="_blank" rel="noopener"><img src="/subkarte/guide/mitsumori-tsukaikata/img/15_staff.jpg" alt="見積書の担当医（見積書に印字）と担当者の入力欄" width="758" height="204" loading="lazy"></a>
+        <figcaption>説明した歯科医師と、担当した TC・受付を分けて残す（歯科サブカルテ&amp;コンサルくん）</figcaption>
+      </figure>
       <p class="caption">TC や受付が説明を補助する場合でも、治療の選択肢の提示と医学的な判断は歯科医師が行い、補助した内容は歯科医師が把握している状態にしておきます。</p>
 
-      <h2 id="law">歯科で見落としやすい法令（特商法・消費者契約法・広告規制）</h2>
+      <h2 id="law">見落としやすい3つの法令</h2>
+      <div class="cards three" role="group" aria-label="見積書・同意書に関わる3つの法令">
+        <div class="card"><div class="card-icon" aria-hidden="true">📄</div><b>特定商取引法</b><div class="card-q">ホワイトニングなど</div><ul><li>内容・期間・金額で対象になる場合</li><li>法定の書面とクーリング・オフ</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">💬</div><b>消費者契約法</b><div class="card-q">説明のしかた</div><ul><li>事実と違う説明をしない</li><li>不利益な事実も伝える</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">🌐</div><b>医療広告規制</b><div class="card-q">ウェブの料金表</div><ul><li>院内の書類とウェブは別の扱い</li><li>載せるなら限定解除の要件</li></ul></div>
+      </div>
       <h3>特定商取引法：ホワイトニングなどが「特定継続的役務」に当たる場合がある</h3>
       <p>特定商取引法は、長期・高額になる一部の役務の契約を「特定継続的役務提供」として、契約前後の法定の書面（概要書面・契約書面）の交付やクーリング・オフを定めています。歯のホワイトニングなどは、<strong>内容・期間・金額によってこの対象に当たる場合</strong>があり、その場合は院内の見積書・同意書とは別に、法定の書面の決まりに従う必要があります。</p>
       <p>該当するかどうかと手続きの詳細は、<a href="https://www.no-trouble.caa.go.jp/what/continuousservices/" target="_blank" rel="noopener">消費者庁の特定商取引法ガイド「特定継続的役務提供」</a>で確認し、迷う場合は地域の歯科医師会などに相談してください。</p>
@@ -547,6 +581,10 @@
         <li><strong>画面上で署名を記録する場合</strong>：署名を含む書類が PDF などの形で出力され、医院の手元に控えとして残るかを確認する。アプリやクラウドをやめたあとも控えが手元に残る形にしておく。<br>患者さんにも、紙または PDF で渡す。</li>
         <li><strong>どちらの場合も</strong>：作成日・作成者・版が分かるようにし、改訂したら古い版も残す。端末1台だけに保存される方法は避ける。<br>患者さんへの渡し方を紙にするか電子にするかは医院の運用で決められるが、<a href="#law">特定商取引法の対象になる契約</a>の法定書面には、電子で交付する場合の要件が別に定められている。</li>
       </ul>
+      <div class="cards" role="group" aria-label="紙と電子の控えの残し方">
+        <div class="card"><div class="card-icon" aria-hidden="true">🗂️</div><b>紙に署名した場合</b><ul><li>原本を患者ごとに綴じて保管</li><li>スキャンした PDF は探すための参照用</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">📱</div><b>画面に署名した場合</b><ul><li>署名入りの PDF が医院の手元に残るか確かめる</li><li>アプリをやめても控えが残る形にする</li></ul></div>
+      </div>
       <h3>3. 個人情報としての扱い</h3>
       <p>見積書と同意書には、氏名と治療内容が書かれています。病歴を含む個人情報は、個人情報保護法の<strong>要配慮個人情報</strong>です（第2条第3項）。</p>
       <p>厚生労働省と個人情報保護委員会の「医療・介護関係事業者における個人情報の適切な取扱いのためのガイダンス」は、診療記録を媒体を問わず個人データとして扱い、安全管理措置を求めています。紙なら施錠できる場所に、電子なら医院が管理する端末とアカウントで、誰が見られるかを医院が把握できる形にします。</p>
