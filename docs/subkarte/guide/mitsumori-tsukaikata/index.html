@@ -257,6 +257,43 @@
       .shots { grid-template-columns: 1fr; }
       .article ol.do { padding: 16px 14px 4px; }
     }
+      /* 2026-12-01 先生「文字ばかり・行間も狭い」＝画面の例・流れの図・見積書の見本・段落を広く */
+    .article p { line-height: 2.25; margin-bottom: 26px; }
+    .article li { line-height: 2.1; }
+    .app-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 24px 0 8px; }
+    .app-shots.two { grid-template-columns: repeat(2, 1fr); max-width: 620px; margin-left: auto; margin-right: auto; }
+    .app-shots figure { margin: 0; }
+    .app-shots img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 14px; box-shadow: 0 8px 24px rgba(29, 29, 27, 0.08); background: #fff; }
+    .app-shots figcaption { font-size: 12px; color: var(--ink-faint); text-align: center; margin-top: 8px; line-height: 1.6; }
+    .article p.app-shots-note { font-size: 12px; line-height: 1.7; color: var(--ink-faint); text-align: center; margin: 0 0 28px; }
+    @media (max-width: 720px) { .app-shots { grid-template-columns: 1fr 1fr; gap: 12px; } }
+    .flow-steps { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 24px 0 30px; padding: 0; counter-reset: step; }
+    .article .flow-steps { padding-left: 0; margin-left: 0; }
+    .flow-steps li { position: relative; background: var(--white); border: 1px solid var(--rule); border-top: 3px solid var(--rose); border-radius: 10px; padding: 14px 10px 12px; text-align: center; margin: 0; }
+    .flow-steps li::before { counter-increment: step; content: counter(step); display: block; font-size: 12px; font-weight: 700; color: var(--rose-deep); margin-bottom: 4px; }
+    .flow-steps b { display: block; font-size: 15px; line-height: 1.5; }
+    .flow-steps small { display: block; font-size: 11.5px; color: var(--ink-faint); line-height: 1.6; margin-top: 6px; }
+    .flow-steps li:not(:last-child)::after { content: "›"; position: absolute; right: -9px; top: 50%; transform: translateY(-50%); color: var(--rose); font-size: 18px; font-weight: 700; }
+    @media (max-width: 720px) { .flow-steps { grid-template-columns: 1fr; gap: 8px; } .flow-steps li { text-align: left; padding: 10px 14px; display: flex; gap: 12px; align-items: baseline; } .flow-steps li::before { margin: 0; } .flow-steps b { display: inline; } .flow-steps small { display: inline; margin: 0 0 0 auto; } .flow-steps li:not(:last-child)::after { content: none; } }
+    .sheet { background: #fffdf8; border: 1px solid var(--rule); border-radius: 6px; box-shadow: 0 10px 28px rgba(29, 29, 27, 0.08); padding: 22px 22px 8px; margin: 24px 0 8px; }
+    .sheet-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--ink); padding-bottom: 8px; margin-bottom: 14px; }
+    .sheet-head b { font-family: var(--serif); font-size: 20px; letter-spacing: 0.3em; }
+    .sheet-head span { font-size: 12px; color: var(--ink-faint); }
+    .sheet table.data { margin: 0; }
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 24px 0 28px; }
+    .cards.three { grid-template-columns: repeat(3, 1fr); }
+    .card { background: var(--white); border: 1px solid var(--rule); border-radius: 12px; padding: 18px 18px 14px; }
+    .card .card-icon { font-size: 26px; line-height: 1; margin-bottom: 8px; }
+    .card b { display: block; font-family: var(--serif); font-size: 16.5px; margin-bottom: 6px; }
+    .card .card-q { font-size: 13px; color: var(--rose-deep); font-weight: 700; margin-bottom: 8px; }
+    .card ul { margin: 0 0 0 1.1em !important; font-size: 13.5px; line-height: 1.8; color: var(--ink-soft); }
+    .card ul li { margin-bottom: 2px !important; }
+    @media (max-width: 720px) { .cards, .cards.three { grid-template-columns: 1fr; } }
+    .shot-one { max-width: 560px; margin: 24px auto 8px; }
+    .shot-one img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 14px; box-shadow: 0 8px 24px rgba(29, 29, 27, 0.08); background: #fff; }
+    .shot-one figcaption { font-size: 12px; color: var(--ink-faint); text-align: center; margin-top: 8px; line-height: 1.6; }
+    .article h1 .h1-sub { display: block; font-size: 0.6em; line-height: 1.7; color: var(--ink-soft); margin-top: 10px; }
+    .article h1, .article h2, .article h3 { word-break: auto-phrase; text-wrap: pretty; }
   </style>
 </head>
 <body>
@@ -316,9 +353,9 @@
           <li><a href="#step4">歯を選んで、料金表から治療を足す</a></li>
           <li><a href="#step5">値引きを入れる</a></li>
           <li><a href="#step6">比較案を足す（例：ブリッジ）</a></li>
-          <li><a href="#step7">担当医・担当者を入れて、患者さんに見せる</a></li>
+          <li><a href="#step7">担当者を入れて、患者さんに見せる</a></li>
           <li><a href="#step8">PDF を確かめて、保存する</a></li>
-          <li><a href="#step9">見積承諾書に署名してもらう（成約の記録）</a></li>
+          <li><a href="#step9">承諾書に署名をもらい、成約を記録</a></li>
           <li><a href="#step10">見積もりの状況と実績を見る</a></li>
           <li><a href="#faq">よくある質問</a></li>
         </ol>
@@ -357,7 +394,8 @@
           <figcaption>ブリッジの編集。単価の欄が2つになります</figcaption>
         </figure>
       </div>
-      <p>使わなくなった項目は、編集画面の <span class="key">アーカイブ（隠す）</span> で一覧から隠せます。隠した項目はあとで戻せます。<span class="key">完全に削除</span> は元に戻せません。どちらを押しても、<strong>作り終えた見積書の金額は変わりません</strong>。</p>
+      <p>使わなくなった項目は、編集画面の <span class="key">アーカイブ（隠す）</span> で一覧から隠せます。隠した項目はあとで戻せます。</p>
+      <p><span class="key">完全に削除</span> は元に戻せません。どちらを押しても、<strong>作り終えた見積書の金額は変わりません</strong>。</p>
 
       <h2 id="step2"><span class="step-head"><span class="step-no">STEP 2</span>見積書を作り始める</span></h2>
       <p class="lead">見積書の画面から、患者さんを選んで作り始めます。</p>
@@ -410,7 +448,8 @@
           <figcaption>治療にチェックを入れて、明細に追加します</figcaption>
         </figure>
       </div>
-      <p>明細には、料金マスタの金額と、選んだ歯（例：右下6）が入ります。<strong>金額と数量はこの画面で直せます</strong>。直しても料金マスタの金額は変わりません。</p>
+      <p>明細には、料金マスタの金額と、選んだ歯（例：右下6）が入ります。<strong>金額と数量はこの画面で直せます</strong>。</p>
+      <p>直しても料金マスタの金額は変わりません。</p>
       <figure class="shot wide">
         <a href="img/11_lines.jpg" target="_blank" rel="noopener"><img src="img/11_lines.jpg" alt="案1の明細。インプラント体242,000円、上部構造198,000円、サージカルガイド60,500円。それぞれ右下6の表示" width="758" height="591" loading="lazy"></a>
         <figcaption>明細。歯の欄を押すと、歯を選び直せます</figcaption>
@@ -454,11 +493,11 @@
       </div>
       <p><span class="key">ブリッジ解除</span> を押すと、ブリッジとしての計算をやめて、「支台単価 × 選んだ歯の本数」の1行になります（ポンティック単価が違うときは、合計も変わります）。案は3つまで足せて、要らなくなった案は枠の右上のごみ箱で消せます。</p>
 
-      <h2 id="step7"><span class="step-head"><span class="step-no">STEP 7</span>担当医・担当者を入れて、患者さんに見せる</span></h2>
+      <h2 id="step7"><span class="step-head"><span class="step-no">STEP 7</span>担当者を入れて、患者さんに見せる</span></h2>
       <p class="lead">見積書を出す人を入れて、患者さん向けの比較画面を開きます。</p>
       <ol class="do">
         <li><strong>担当医</strong>を入れます（任意）。見積書の PDF に印字されます。</li>
-        <li><strong>担当者</strong>を入れます（任意）。TC や受付の名前を入れておくと、「実績」で担当者ごとの成約率が出ます。担当者は PDF には出ません。</li>
+        <li><strong>担当者</strong>を入れます（任意）。TC や受付の名前を入れておくと、「実績」で担当者ごとの成約率が出ます。<br>担当者は PDF には出ません。</li>
         <li>患者さんに伝えたいことがあれば、<strong>備考</strong>に入れます。</li>
         <li>黒い <span class="key">🖥️ 患者に見せる（比較表示）</span> を押します。<strong>保存していなくても</strong>開けます。</li>
       </ol>
@@ -493,7 +532,7 @@
       </div>
       <p><span class="key">PDFを出力・共有</span> を押すと共有メニューが開き、プリント・ファイルへの保存・AirDrop などを選べます。保存した見積書は、見積書の画面の一覧から開き直せます。</p>
 
-      <h2 id="step9"><span class="step-head"><span class="step-no">STEP 9</span>見積承諾書に署名してもらう（成約の記録）</span></h2>
+      <h2 id="step9"><span class="step-head"><span class="step-no">STEP 9</span>承諾書に署名をもらい、成約を記録</span></h2>
       <p class="lead">患者さんが選んだ案で承諾書を作り、iPad で署名してもらいます。署名すると、その見積書が「成約」として記録されます。</p>
       <ol class="do">
         <li>見積書の画面の一覧から、保存した見積書を開きます。</li>
@@ -523,7 +562,8 @@
         <figcaption>署名済みの承諾書。選んだ案の明細と歯式の図が入ります</figcaption>
       </figure>
       <p>すでに「成約」になっている見積書で、別の案の承諾書に署名しても、成約の案は変わりません。案が変わったときは、STEP 10 の「見積もりの状況」で記録を直してください。</p>
-      <p>署名済みの承諾書は、右上の <span class="key">PDF共有</span> から印刷や保存ができます。署名したあとで承諾書を直して保存すると、<strong>署名は無効になり、それまでの署名済みの PDF は削除されます</strong>。署名をもらい直すことになるので、署名済みの PDF を残したいときは、直す前に「PDF共有」から保存してください。</p>
+      <p>署名済みの承諾書は、右上の <span class="key">PDF共有</span> から印刷や保存ができます。署名したあとで承諾書を直して保存すると、<strong>署名は無効になり、それまでの署名済みの PDF は削除されます</strong>。</p>
+      <p>署名をもらい直すことになるので、署名済みの PDF を残したいときは、直す前に「PDF共有」から保存してください。</p>
       <div class="note">
         <p>同意書・承諾書の作成と電子サインは、有料プランの本契約後に使えます（無料トライアル中は使えません）。</p>
         <p>見積承諾書のほかに、抜歯・インプラント・矯正などの同意書のひな形も入っています。ホームの「同意書・承諾書」から作れます。</p>
@@ -553,23 +593,28 @@
       <h2 id="faq">よくある質問</h2>
       <div class="faq-item">
         <h3>無料でどこまで使えますか？</h3>
-        <p>見積書は3件まで、期限なく無料で作れます。無料トライアル中と有料プランの契約中は、件数の上限なく作れます。同意書・承諾書の作成と電子サインは、書類として保存される性質上、有料プランの本契約後にご利用いただけます（無料トライアル中は対象外です）。</p>
+        <p>見積書は3件まで、期限なく無料で作れます。無料トライアル中と有料プランの契約中は、件数の上限なく作れます。</p>
+      <p>同意書・承諾書の作成と電子サインは、書類として保存される性質上、有料プランの本契約後にご利用いただけます（無料トライアル中は対象外です）。</p>
       </div>
       <div class="faq-item">
         <h3>料金マスタの金額を変えると、作った見積書の金額も変わりますか？</h3>
-        <p>変わりません。見積書の明細には、作った時点の金額が入ります。料金マスタの金額を変えたり、項目を隠したり削除したりしても、保存済みの見積書はそのままです。</p>
+        <p>変わりません。見積書の明細には、作った時点の金額が入ります。</p>
+      <p>料金マスタの金額を変えたり、項目を隠したり削除したりしても、保存済みの見積書はそのままです。</p>
       </div>
       <div class="faq-item">
         <h3>見積書そのものにも署名をもらえますか？</h3>
-        <p>もらえます。見積書の画面の「署名する（電子サイン）」から署名すると、署名入りの見積書の PDF になります。ただし「成約」の記録になるのは、見積承諾書に署名したときです。見積書への署名だけでは成約になりません。</p>
+        <p>もらえます。見積書の画面の「署名する（電子サイン）」から署名すると、署名入りの見積書の PDF になります。</p>
+      <p>ただし「成約」の記録になるのは、見積承諾書に署名したときです。見積書への署名だけでは成約になりません。</p>
       </div>
       <div class="faq-item">
         <h3>成約を間違えて記録しました。取り消せますか？</h3>
-        <p>取り消せます。「見積もりの状況」の下の「最近の処理」から、その見積書の「未確定に戻す」を押してください。成約・見送りの記録が外れて、未確定の一覧に戻ります。「最近の処理」に出るのは、直近の10件です。</p>
+        <p>取り消せます。「見積もりの状況」の下の「最近の処理」から、その見積書の「未確定に戻す」を押してください。</p>
+      <p>成約・見送りの記録が外れて、未確定の一覧に戻ります。「最近の処理」に出るのは、直近の10件です。</p>
       </div>
       <div class="faq-item">
         <h3>署名したあとで承諾書を直せますか？</h3>
-        <p>直せますが、保存すると署名は無効になり、もう一度署名が必要になります。そのとき、<strong>それまでの署名済みの PDF は削除されます</strong>。残したいときは、直す前に「PDF共有」から印刷するかファイルに保存してください。成約の記録はそのまま残るので、選ぶ案が変わるときは「見積もりの状況」で直してください。</p>
+        <p>直せますが、保存すると署名は無効になり、もう一度署名が必要になります。そのとき、<strong>それまでの署名済みの PDF は削除されます</strong>。</p>
+      <p>残したいときは、直す前に「PDF共有」から印刷するかファイルに保存してください。成約の記録はそのまま残るので、選ぶ案が変わるときは「見積もりの状況」で直してください。</p>
       </div>
 
       <p style="margin-top:28px;">見積書と同意書に何を書くか、説明の流れや保管の考え方は、<a href="/subkarte/guide/jihi-mitsumori-doui/">歯科の見積もり・見積書と同意書の作り方</a>で、架空の記入例と一緒に整理しています。</p>
@@ -578,7 +623,8 @@
       <div class="app-box">
         <img src="/subkarte/img/icon.png" alt="歯科サブカルテ&コンサルくんのアイコン" width="64" height="64" loading="lazy">
         <div>
-          <p>「歯科サブカルテ&amp;コンサルくん」は、歯科医院向けのサブカルテアプリです。手書きのカルテメモ、治療計画と診療記録、自費の見積書・同意書と電子サイン、成約の管理までを iPad 1台で扱えます。見積書は3件まで、期限なく無料で作れます。有料プランは月額 ¥4,980・年額 ¥49,800（いずれも税込）です。</p>
+          <p>「歯科サブカルテ&amp;コンサルくん」は、歯科医院向けのサブカルテアプリです。手書きのカルテメモ、治療計画と診療記録、自費の見積書・同意書と電子サイン、成約の管理までを iPad 1台で扱えます。</p>
+      <p>見積書は3件まで、期限なく無料で作れます。有料プランは月額 ¥4,980・年額 ¥49,800（いずれも税込）です。</p>
           <p class="small">※ 歯科医院の業務支援を目的としたツールで、医療機器ではありません。見積金額・治療内容・同意書の記載内容は、利用される歯科医院の責任でご確認ください。アプリの記録は院内の補助的な記録であり、診療録（カルテ）に代わるものではありません。画面は 2026年10月時点の iPad 版です。</p>
           <a href="/subkarte/" class="btn-lp">歯科サブカルテ&amp;コンサルくんの詳細を見る</a>
         </div>

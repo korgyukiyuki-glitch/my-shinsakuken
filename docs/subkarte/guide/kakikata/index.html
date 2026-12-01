@@ -232,6 +232,43 @@
     .article ul li, .article ol li { margin-bottom: 10px; }
     .faq-item p + p { margin-top: 10px; }
     .note p + p { margin-top: 10px; }
+      /* 2026-12-01 先生「文字ばかり・行間も狭い」＝画面の例・流れの図・見積書の見本・段落を広く */
+    .article p { line-height: 2.25; margin-bottom: 26px; }
+    .article li { line-height: 2.1; }
+    .app-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 24px 0 8px; }
+    .app-shots.two { grid-template-columns: repeat(2, 1fr); max-width: 620px; margin-left: auto; margin-right: auto; }
+    .app-shots figure { margin: 0; }
+    .app-shots img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 14px; box-shadow: 0 8px 24px rgba(29, 29, 27, 0.08); background: #fff; }
+    .app-shots figcaption { font-size: 12px; color: var(--ink-faint); text-align: center; margin-top: 8px; line-height: 1.6; }
+    .article p.app-shots-note { font-size: 12px; line-height: 1.7; color: var(--ink-faint); text-align: center; margin: 0 0 28px; }
+    @media (max-width: 720px) { .app-shots { grid-template-columns: 1fr 1fr; gap: 12px; } }
+    .flow-steps { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 24px 0 30px; padding: 0; counter-reset: step; }
+    .article .flow-steps { padding-left: 0; margin-left: 0; }
+    .flow-steps li { position: relative; background: var(--white); border: 1px solid var(--rule); border-top: 3px solid var(--rose); border-radius: 10px; padding: 14px 10px 12px; text-align: center; margin: 0; }
+    .flow-steps li::before { counter-increment: step; content: counter(step); display: block; font-size: 12px; font-weight: 700; color: var(--rose-deep); margin-bottom: 4px; }
+    .flow-steps b { display: block; font-size: 15px; line-height: 1.5; }
+    .flow-steps small { display: block; font-size: 11.5px; color: var(--ink-faint); line-height: 1.6; margin-top: 6px; }
+    .flow-steps li:not(:last-child)::after { content: "›"; position: absolute; right: -9px; top: 50%; transform: translateY(-50%); color: var(--rose); font-size: 18px; font-weight: 700; }
+    @media (max-width: 720px) { .flow-steps { grid-template-columns: 1fr; gap: 8px; } .flow-steps li { text-align: left; padding: 10px 14px; display: flex; gap: 12px; align-items: baseline; } .flow-steps li::before { margin: 0; } .flow-steps b { display: inline; } .flow-steps small { display: inline; margin: 0 0 0 auto; } .flow-steps li:not(:last-child)::after { content: none; } }
+    .sheet { background: #fffdf8; border: 1px solid var(--rule); border-radius: 6px; box-shadow: 0 10px 28px rgba(29, 29, 27, 0.08); padding: 22px 22px 8px; margin: 24px 0 8px; }
+    .sheet-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--ink); padding-bottom: 8px; margin-bottom: 14px; }
+    .sheet-head b { font-family: var(--serif); font-size: 20px; letter-spacing: 0.3em; }
+    .sheet-head span { font-size: 12px; color: var(--ink-faint); }
+    .sheet table.data { margin: 0; }
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 24px 0 28px; }
+    .cards.three { grid-template-columns: repeat(3, 1fr); }
+    .card { background: var(--white); border: 1px solid var(--rule); border-radius: 12px; padding: 18px 18px 14px; }
+    .card .card-icon { font-size: 26px; line-height: 1; margin-bottom: 8px; }
+    .card b { display: block; font-family: var(--serif); font-size: 16.5px; margin-bottom: 6px; }
+    .card .card-q { font-size: 13px; color: var(--rose-deep); font-weight: 700; margin-bottom: 8px; }
+    .card ul { margin: 0 0 0 1.1em !important; font-size: 13.5px; line-height: 1.8; color: var(--ink-soft); }
+    .card ul li { margin-bottom: 2px !important; }
+    @media (max-width: 720px) { .cards, .cards.three { grid-template-columns: 1fr; } }
+    .shot-one { max-width: 560px; margin: 24px auto 8px; }
+    .shot-one img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 14px; box-shadow: 0 8px 24px rgba(29, 29, 27, 0.08); background: #fff; }
+    .shot-one figcaption { font-size: 12px; color: var(--ink-faint); text-align: center; margin-top: 8px; line-height: 1.6; }
+    .article h1 .h1-sub { display: block; font-size: 0.6em; line-height: 1.7; color: var(--ink-soft); margin-top: 10px; }
+    .article h1, .article h2, .article h3 { word-break: auto-phrase; text-wrap: pretty; }
   </style>
 </head>
 <body>
@@ -296,6 +333,15 @@
       </div>
 
       <h2 id="rules">院内でそろえたい7つの書き方</h2>
+      <div class="cards three" role="group" aria-label="院内でそろえたい7つの書き方">
+        <div class="card"><div class="card-icon" aria-hidden="true">📅</div><b>1. 日付と記入者</b><ul><li>毎回残す</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">🗨️</div><b>2. 言葉・事実・見立て</b><ul><li>分けて書く</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">👪</div><b>3. 誰から聞いたか</b><ul><li>「長女さんより」</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">👁️</div><b>4. 読まれる前提</b><ul><li>人柄を決めつけない</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">🔤</div><b>5. 略語をそろえる</b><ul><li>院内の一覧で</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">✏️</div><b>6. 訂正は消さない</b><ul><li>誰がいつ直したか</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">📘</div><b>7. 診療録にも書く</b><ul><li>サブカルテだけにしない</li></ul></div>
+      </div>
 
       <h3>1. 日付と記入者を、毎回残す</h3>
       <p>1つの用紙に何人もが書き足していくのがサブカルテです。書いた日付と記入者（歯科医師・歯科衛生士・受付・TC など）が分からないと、その記録がいつの時点の話で、誰に確かめればよいのかが分かりません。</p>
@@ -323,6 +369,11 @@
         <li><strong>紙</strong>：二重線で消して読める状態にし、横に正しい内容・日付・訂正した人を書く</li>
         <li><strong>電子</strong>：手書きアプリの消しゴムや取り消しは、消す前の内容が残らないことがあります。書き間違いは消しゴムで消すのではなく、線で消して書き直す、日付と記入者を添えて追記する、という院内のルールにそろえておくと、あとから経緯をたどれます</li>
       </ul>
+      <div class="sheet" role="img" aria-label="紙のサブカルテの訂正の例。誤った歯の番号を二重線で消し、横に正しい番号と訂正した日付と人を書いている">
+        <div class="sheet-head"><b>訂正の例</b><span>架空の記録</span></div>
+        <p style="margin:0 0 6px; font-family: var(--serif); font-size: 15px; line-height: 2;">11/6　<span style="text-decoration: line-through double;">左下6番</span> 右下6番 根管治療 1回目（記入：歯科医師 B）</p>
+        <p style="margin:0 0 12px; font-size: 13px; color: var(--rose-deep); line-height: 1.8;">↑ 11/6 部位を訂正（訂正：歯科医師 B）。消した文字は読める状態のまま</p>
+      </div>
 
       <h3>7. 診療録に書くべきことは、サブカルテだけにしない</h3>
       <p>サブカルテにだけ書いても、診療録に記載したことにはなりません。たとえば歯科医師法施行規則第22条は、美容を目的とする処置や治療を行う場合、「患者の主訴及び希望する治療の内容」を診療録の記載事項に含めています。</p>
@@ -369,6 +420,11 @@
 
       <h2 id="careful">書き方に気をつけたい情報</h2>
       <p>個人情報保護法は、病歴、信条（思想や信仰）、社会的身分、障害があることなどを含む個人情報を「要配慮個人情報」として、取得や第三者への提供に原則として本人の同意を求めています。個人情報保護委員会のガイドラインは、病院等を受診したという事実そのものも要配慮個人情報に当たるとしています。</p>
+      <div class="cards three" role="group" aria-label="書き方に気をつけたい3つの点">
+        <div class="card"><div class="card-icon" aria-hidden="true">🎯</div><b>必要な範囲で</b><ul><li>通院できる時間帯</li><li>付き添い・説明の配慮</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">⚖️</div><b>単独では当たらないものも</b><ul><li>国籍・職業・学歴だけの情報</li><li>書く必要があるかで判断</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">🔒</div><b>置き場所</b><ul><li>漏えいは報告が要る場合あり</li><li>誰が見られるかを把握</li></ul></div>
+      </div>
       <p>サブカルテに書く患者さんの記録の多くは、もともとこの扱いを受ける情報です。</p>
       <ul>
         <li><strong>生活背景は、診療や説明に必要な範囲で</strong>：通院できる時間帯、付き添いの有無、説明で気をつけることなど、次の診療に役立つことに絞ります。宗教や思想などの信条は要配慮個人情報に当たるため、診療上の必要（食事や処置への配慮など）がある場合に、その必要が分かる形で書きます</li>
@@ -378,8 +434,14 @@
 
       <h2 id="kaiji">患者さんから「見せてほしい」と言われたら</h2>
       <p>個人情報保護法第33条は、本人が、自分が識別される「保有個人データ」の開示を請求できることと、開示しないことができる場合（本人や第三者の生命・身体・財産その他の権利利益を害するおそれがある場合など3つ）を定めています。「診療情報の提供等に関する指針」は、患者さんから診療記録の開示を求められた場合は、原則として応じなければならないとしています。</p>
+      <div class="cards" role="group" aria-label="開示を求められたときの4つの点">
+        <div class="card"><div class="card-icon" aria-hidden="true">📂</div><b>対象になりうる</b><ul><li>名前がサブカルテでも</li><li>診療の過程の記録なら</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">🧾</div><b>メモでも個人情報</b><ul><li>個人を識別できれば当たる</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">🩺</div><b>判断が書いてあっても</b><ul><li>それだけで拒めない</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">🙅</div><b>理由は尋ねない</b><ul><li>迷うときは院内で確認</li></ul></div>
+      </div>
       <ul>
-        <li><strong>サブカルテが対象になるか</strong>：指針の「診療記録」は、診療録、処方せん、エックス線写真、紹介状などを例に挙げたうえで「その他の診療の過程で患者の身体状況、病状、治療等について作成、記録又は保存された書類、画像等の記録」としています。サブカルテやメモを名指しした記載は、今回確認した範囲では見当たりませんでした。<br>ただし、<strong>サブカルテという名前だけで開示の対象外とは判断できません</strong>。個人情報保護法の「保有個人データ」（体系的に整理して検索できる形で持ち、医院が開示や訂正などの権限を持つ個人データ）や、指針の「診療記録」に当たるかを、記録の内容と管理のしかたに照らして確認します</li>
+        <li><strong>サブカルテが対象になるか</strong>：指針の「診療記録」は、診療録、処方せん、エックス線写真、紹介状などを例に挙げたうえで「その他の診療の過程で患者の身体状況、病状、治療等について作成、記録又は保存された書類、画像等の記録」としています。サブカルテやメモを名指しした記載は、今回確認した範囲では見当たりませんでした。<br><br>ただし、<strong>サブカルテという名前だけで開示の対象外とは判断できません</strong>。個人情報保護法の「保有個人データ」（体系的に整理して検索できる形で持ち、医院が開示や訂正などの権限を持つ個人データ）や、指針の「診療記録」に当たるかを、記録の内容と管理のしかたに照らして確認します</li>
         <li><strong>関係する記載</strong>：医療・介護ガイダンスのQ&amp;Aは、メモ等に記載されている情報でも、特定の個人を識別できれば個人情報に当たるとしています。また、電子カルテの付箋や加筆修正の履歴に記録された情報も、開示請求の対象になりうるとしています</li>
         <li><strong>書き手の判断が書いてあっても</strong>：ガイダンスは、診療録に医師の判断や評価が含まれていることを理由に、開示を拒むことはできないとしています</li>
         <li><strong>手続き</strong>：請求の理由を尋ねたり書かせたりすることは不適切とされています。開示しないことができる場合に当たるかもしれないときは、院内の検討委員会等で検討することが望ましいとされています</li>

@@ -553,3 +553,8 @@ tools/pre-commit
 
 ## 2026-12-01 14:49
 tools/hooks/pre-commit
+
+## 2026-12-01 15:03
+docs/subkarte/guide/kakikata/index.html
+docs/subkarte/guide/mitsumori-tsukaikata/index.html
+docs/subkarte/guide/subkarte-towa/index.html
