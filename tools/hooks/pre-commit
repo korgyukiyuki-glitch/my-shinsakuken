@@ -1,7 +1,10 @@
 #!/bin/sh
-# Guide-page readability gate (tools/guide_check.py). Install: cp tools/pre-commit .git/hooks/pre-commit
+# Guide-page readability gate (tools/guide_check.py).
+# Install (this repo only): git config core.hooksPath tools/hooks
+# The global hook (~/.git-template/hooks/pre-commit = PROGRESS.md log) is called first so it keeps working.
 # Blocks a commit when a staged guide page breaks the 5 rules (行間・題名・改行・画像・文字だけにしない).
 # Escape hatch only for wording fixes on frozen pages (MAGI 23 A6): GUIDE_CHECK_SKIP=1 git commit ...
+[ -x "$HOME/.git-template/hooks/pre-commit" ] && { "$HOME/.git-template/hooks/pre-commit" || exit 1; }
 files=$(git diff --cached --name-only --diff-filter=ACM | grep -E '^docs/[^/]+/guide/[^/]+/index\.html$')
 [ -z "$files" ] && exit 0
 if [ "$GUIDE_CHECK_SKIP" = "1" ]; then echo "guide_check: skipped by GUIDE_CHECK_SKIP=1"; exit 0; fi

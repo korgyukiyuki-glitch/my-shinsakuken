@@ -587,3 +587,7 @@ docs/otasuke/guide/hajimekata/index.html
 docs/otasuke/guide/route-kimekata/index.html
 docs/otasuke/guide/setsumeisho/index.html
 docs/otasuke/guide/yoyaku-ireru/index.html
+
+## 2026-12-01 16:36
+docs/subkarte/guide/jihi-mitsumori-doui/index.html
+tools/hooks/pre-commit
