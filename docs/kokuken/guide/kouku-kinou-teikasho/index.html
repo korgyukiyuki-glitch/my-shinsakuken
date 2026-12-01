@@ -304,6 +304,43 @@
     .app-shots figcaption { font-size: 12px; color: var(--ink-mute); text-align: center; margin-top: 8px; line-height: 1.6; }
     .article p.app-shots-note, .app-shots-note { font-size: 12px; line-height: 1.7; color: var(--ink-mute); text-align: center; margin: 0 0 24px; }
     @media (max-width: 720px) { .app-shots { grid-template-columns: 1fr 1fr; gap: 12px; } }
+      /* 2026-12-01 先生「文字ばかり・行間も狭い」＝画面の例・流れの図・見積書の見本・段落を広く */
+    .article p { line-height: 2.25; margin-bottom: 26px; }
+    .article li { line-height: 2.1; }
+    .app-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 24px 0 8px; }
+    .app-shots.two { grid-template-columns: repeat(2, 1fr); max-width: 620px; margin-left: auto; margin-right: auto; }
+    .app-shots figure { margin: 0; }
+    .app-shots img { width: 100%; height: auto; border: 1px solid var(--hairline); border-radius: 14px; box-shadow: 0 8px 24px rgba(29, 29, 27, 0.08); background: #fff; }
+    .app-shots figcaption { font-size: 12px; color: var(--ink-mute); text-align: center; margin-top: 8px; line-height: 1.6; }
+    .article p.app-shots-note { font-size: 12px; line-height: 1.7; color: var(--ink-mute); text-align: center; margin: 0 0 28px; }
+    @media (max-width: 720px) { .app-shots { grid-template-columns: 1fr 1fr; gap: 12px; } }
+    .flow-steps { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin: 24px 0 30px; padding: 0; counter-reset: step; }
+    .article .flow-steps { padding-left: 0; margin-left: 0; }
+    .flow-steps li { position: relative; background: #fff; border: 1px solid var(--hairline); border-top: 3px solid var(--accent); border-radius: 10px; padding: 14px 10px 12px; text-align: center; margin: 0; }
+    .flow-steps li::before { counter-increment: step; content: counter(step); display: block; font-size: 12px; font-weight: 700; color: var(--accent-deep); margin-bottom: 4px; }
+    .flow-steps b { display: block; font-size: 15px; line-height: 1.5; }
+    .flow-steps small { display: block; font-size: 11.5px; color: var(--ink-mute); line-height: 1.6; margin-top: 6px; }
+    .flow-steps li:not(:last-child)::after { content: "›"; position: absolute; right: -9px; top: 50%; transform: translateY(-50%); color: var(--accent); font-size: 18px; font-weight: 700; }
+    @media (max-width: 720px) { .flow-steps { grid-template-columns: 1fr; gap: 8px; } .flow-steps li { text-align: left; padding: 10px 14px; display: flex; gap: 12px; align-items: baseline; } .flow-steps li::before { margin: 0; } .flow-steps b { display: inline; } .flow-steps small { display: inline; margin: 0 0 0 auto; } .flow-steps li:not(:last-child)::after { content: none; } }
+    .sheet { background: #fffdf8; border: 1px solid var(--hairline); border-radius: 6px; box-shadow: 0 10px 28px rgba(29, 29, 27, 0.08); padding: 22px 22px 8px; margin: 24px 0 8px; }
+    .sheet-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--ink); padding-bottom: 8px; margin-bottom: 14px; }
+    .sheet-head b { font-family: var(--font-serif); font-size: 20px; letter-spacing: 0.3em; }
+    .sheet-head span { font-size: 12px; color: var(--ink-mute); }
+    .sheet table.data { margin: 0; }
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 24px 0 28px; }
+    .cards.three { grid-template-columns: repeat(3, 1fr); }
+    .card { background: #fff; border: 1px solid var(--hairline); border-radius: 12px; padding: 18px 18px 14px; }
+    .card .card-icon { font-size: 26px; line-height: 1; margin-bottom: 8px; }
+    .card b { display: block; font-family: var(--font-serif); font-size: 16.5px; margin-bottom: 6px; }
+    .card .card-q { font-size: 13px; color: var(--accent-deep); font-weight: 700; margin-bottom: 8px; }
+    .card ul { margin: 0 0 0 1.1em !important; font-size: 13.5px; line-height: 1.8; color: var(--ink-soft); }
+    .card ul li { margin-bottom: 2px !important; }
+    @media (max-width: 720px) { .cards, .cards.three { grid-template-columns: 1fr; } }
+    .shot-one { max-width: 560px; margin: 24px auto 8px; }
+    .shot-one img { width: 100%; height: auto; border: 1px solid var(--hairline); border-radius: 14px; box-shadow: 0 8px 24px rgba(29, 29, 27, 0.08); background: #fff; }
+    .shot-one figcaption { font-size: 12px; color: var(--ink-mute); text-align: center; margin-top: 8px; line-height: 1.6; }
+    .article h1 .h1-sub { display: block; font-size: 0.6em; line-height: 1.7; color: var(--ink-soft); margin-top: 10px; }
+    .article h1, .article h2, .article h3 { word-break: auto-phrase; text-wrap: pretty; }
   </style>
 </head>
 <body>
@@ -401,7 +438,13 @@
 
       <h2 id="about">口腔機能低下症とは</h2>
       <p>「基本的な考え方」では、口腔機能低下症を、加齢だけでなく疾患や障害などさまざまな要因によって、口腔の機能が複合的に低下している疾患としています。う蝕や歯の喪失のような器質的な障害とは異なり、いくつもの機能の低下が重なって現れる病態です。</p>
-      <p>放置すると、咀嚼障害や摂食嚥下障害などの機能障害に進み、低栄養やフレイル、サルコペニアを進めて全身の健康を損なうとされています。そのため、中年期からの適切な診断と管理が必要とされています。症状としては、口腔内の微生物の増加、口腔乾燥、咬合力の低下、舌や口唇の運動機能の低下、舌の筋力の低下、咀嚼や嚥下の機能の低下が挙げられています。</p>
+      <p>放置すると、咀嚼障害や摂食嚥下障害などの機能障害に進み、低栄養やフレイル、サルコペニアを進めて全身の健康を損なうとされています。そのため、中年期からの適切な診断と管理が必要とされています。</p>
+      <p>症状としては、口腔内の微生物の増加、口腔乾燥、咬合力の低下、舌や口唇の運動機能の低下、舌の筋力の低下、咀嚼や嚥下の機能の低下が挙げられています。</p>
+      <ol class="flow-steps" aria-label="放置したときの流れ">
+        <li><b>口腔機能の低下</b><small>複数の機能が重なって</small></li>
+        <li><b>機能障害</b><small>咀嚼障害・摂食嚥下障害</small></li>
+        <li><b>全身の健康</b><small>低栄養・フレイル・サルコペニア</small></li>
+      </ol>
 
       <h2 id="items">口腔機能低下症の検査7項目と基準値（一覧表）</h2>
       <p>7つの下位症状を調べる検査を「口腔機能精密検査」と呼びます。検査方法が2つ示されている項目は、どちらを用いてもかまいません。</p>
@@ -430,6 +473,15 @@
 
       <h2 id="methods">7項目それぞれの検査方法</h2>
       <p>以下は「基本的な考え方」の手順の要約です。舌口唇運動機能・舌圧・咀嚼機能の検査と咬合力検査は、義歯を使っている人は義歯を装着した状態で測ります。</p>
+      <div class="cards three" role="group" aria-label="7項目と検査">
+        <div class="card"><div class="card-icon" aria-hidden="true">🦠</div><b>① 口腔衛生状態不良</b><ul><li>舌背上の微生物数 / TCI</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">💧</div><b>② 口腔乾燥</b><ul><li>口腔粘膜湿潤度 / 唾液量</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">🦷</div><b>③ 咬合力低下</b><ul><li>咬合力検査 / 残存歯数</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">👅</div><b>④ 舌口唇運動機能低下</b><ul><li>オーラルディアドコキネシス</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">💪</div><b>⑤ 低舌圧</b><ul><li>舌圧検査</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">🍙</div><b>⑥ 咀嚼機能低下</b><ul><li>咀嚼能力検査 / 咀嚼能率スコア法</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">🥤</div><b>⑦ 嚥下機能低下</b><ul><li>EAT-10 / 聖隷式</li></ul></div>
+      </div>
 
       <h3>① 口腔衛生状態不良：舌背上の微生物数／TCI</h3>
       <p>微生物数は、水に浸した滅菌綿棒を定圧検体採取器具に付け、20gfの力で舌背中央部を1cmの長さで3往復こすって検体を採り、口腔内細菌カウンタで測ります。TCI（Tongue Coating Index）は、舌の表面を9つに分け、各エリアの舌苔をスコア0・1・2の3段階で評価し、合計から算出します。</p>
@@ -438,7 +490,8 @@
       <p>口腔粘膜湿潤度は、舌尖から約10mmの舌背中央部で測ります。唾液量はサクソンテストで、医療用ガーゼ（タイプⅢ・7.5cm四方・12Ply）の2分後の重量増加で評価します。</p>
 
       <h3>③ 咬合力低下：咬合力検査／残存歯数</h3>
-      <p>咬合力検査は、咬頭嵌合位で3秒間くいしばったときの歯列全体の咬合力を測ります。基準値は使う機器と解析の条件で異なり、デンタルプレスケールⅡでは、バイトフォースアナライザの圧力フィルタによる自動クリーニングの有無で350N未満と500N未満に分かれます。両方を調べた場合は、<strong>咬合力検査の結果を優先</strong>します。</p>
+      <p>咬合力検査は、咬頭嵌合位で3秒間くいしばったときの歯列全体の咬合力を測ります。基準値は使う機器と解析の条件で異なり、デンタルプレスケールⅡでは、バイトフォースアナライザの圧力フィルタによる自動クリーニングの有無で350N未満と500N未満に分かれます。</p>
+      <p>両方を調べた場合は、<strong>咬合力検査の結果を優先</strong>します。</p>
 
       <h3>④ 舌口唇運動機能低下：オーラルディアドコキネシス</h3>
       <p>/pa/、/ta/、/ka/ をそれぞれ5秒間発音してもらい、回数を数えて1秒あたりに換算します。いずれか1つでも6回/秒未満なら該当です。</p>
@@ -447,24 +500,30 @@
       <p>舌圧測定器につないだ舌圧プローブを、舌と口蓋の間で、随意的に最大の力で数秒間押しつぶしてもらい、最大舌圧を測ります。基準は<strong>30kPa未満</strong>で、「基本的な考え方」では年齢による区別は示されていません。</p>
 
       <h3>⑥ 咀嚼機能低下：咀嚼能力検査／咀嚼能率スコア法</h3>
-      <p>咀嚼能力検査は、2gのグミゼリーを20秒間自由に咀嚼してもらい、10mLの水で含嗽させてからグミと水をメッシュ内に吐き出してもらい、通過した液のグルコース濃度を測ります。咀嚼能率スコア法は、専用のグミゼリーを30回咀嚼した後の粉砕の程度を、視覚資料と照らして評価します。どちらもグミゼリーを使うため、誤嚥・誤飲のリスクを考えて実施を判断します。</p>
+      <p>咀嚼能力検査は、2gのグミゼリーを20秒間自由に咀嚼してもらい、10mLの水で含嗽させてからグミと水をメッシュ内に吐き出してもらい、通過した液のグルコース濃度を測ります。咀嚼能率スコア法は、専用のグミゼリーを30回咀嚼した後の粉砕の程度を、視覚資料と照らして評価します。</p>
+      <p>どちらもグミゼリーを使うため、誤嚥・誤飲のリスクを考えて実施を判断します。</p>
 
       <h3>⑦ 嚥下機能低下：EAT-10／聖隷式嚥下質問紙</h3>
       <p>どちらかの質問紙で評価します。この項目の該当者には嚥下障害の患者が含まれるため、該当した場合は、反復唾液嚥下テスト、改訂水飲みテスト、頸部聴診法などのスクリーニングの結果も踏まえ、必要に応じて嚥下造影検査や嚥下内視鏡検査などの精密検査を行います。</p>
 
       <h2 id="criteria">口腔機能低下症の診断基準：7項目中3項目以上</h2>
       <p>7つの下位症状のうち<strong>3項目以上に該当</strong>する場合に、口腔機能低下症と診断されます。検査の実施については、「基本的な考え方」に次の整理があります。</p>
+      <div class="cards" role="group" aria-label="機器を使う検査と使わない検査">
+        <div class="card"><div class="card-icon" aria-hidden="true">🔧</div><b>専用機器を使う5検査</b><ul><li>微生物数・湿潤度・咬合力・舌圧・咀嚼能力</li><li>行ったかで管理料1・2が変わる</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">✋</div><b>機器を使わない検査</b><ul><li>TCI・サクソン・残存歯数・ODK など</li><li>これだけでも3項目以上で診断</li></ul></div>
+      </div>
       <ul>
         <li>原則として、7項目すべての検査を行うことが望ましい</li>
         <li>実施できない項目がある場合は、実施した検査のうち3項目以上の該当で診断する</li>
         <li>専用機器が必要な検査（舌背上の微生物数・口腔粘膜湿潤度・咬合力検査・舌圧検査・咀嚼能力検査）をいずれも行わない場合でも、機器を用いない検査（TCI・サクソンテスト・残存歯数・オーラルディアドコキネシス・咀嚼能率スコア法・EAT-10または聖隷式）のうち3項目以上で診断する（令和8年3月版で明記）</li>
       </ul>
-      <p>検査結果は、診療録に記載するか、記録用紙（別添2）に記載して診療録に添付します。管理計画書（別添3）などに検査結果を記載し、その写しを添付する方法も示されています（様式の欄と書き方は「<a href="/kokuken/guide/kiroku-yoshi/">口腔機能低下症の記録用紙と管理計画書</a>」）。なお、精密検査・診断・再評価は対面で行う必要があります。</p>
+      <p>検査結果は、診療録に記載するか、記録用紙（別添2）に記載して診療録に添付します。管理計画書（別添3）などに検査結果を記載し、その写しを添付する方法も示されています（様式の欄と書き方は「<a href="/kokuken/guide/kiroku-yoshi/">口腔機能低下症の記録用紙と管理計画書</a>」）。</p>
+      <p>なお、精密検査・診断・再評価は対面で行う必要があります。</p>
       <div class="note">
         <p>専用機器を使う5つの検査を行ったかどうかで、算定できる口腔機能管理料の区分（管理料1・2）が変わります。詳しくは「<a href="/kokuken/guide/santei-r8/">口腔機能低下症の算定（令和8年度）</a>」をご覧ください。</p>
       </div>
 
-      <h2 id="names">傷病名の3段階：疑い／口腔機能管理中／口腔機能低下症</h2>
+      <h2 id="names">傷病名の3段階（疑い・管理中・診断）</h2>
       <p>検査の前後で使う傷病名は、次の3つに整理できます。</p>
       <div class="table-scroll">
         <table class="data compact">
@@ -483,7 +542,7 @@
       <p>使うときは、次の3点に注意してください。</p>
       <ul>
         <li>問19は、該当項目の数による線引きを定めていません。「1〜2項目の該当で口腔機能管理中」とする整理は運用上のもので、管理が必要かどうかは歯科医師が判断します。</li>
-        <li>令和8年度改定で口腔機能指導加算は削除され、口腔機能実地指導料が新設されました。改定後の扱いは、地域の審査の考え方も含めて確認してください。<!-- 要確認：令和8年度の疑義解釈で問19と同趣旨の問答が再掲されたか（2026-10-21時点で未確認）。口腔機能実地指導料（B001-2-2）への適用の明文は見つけられていない --></li>
+        <li>令和8年度改定で口腔機能指導加算は削除され、口腔機能実地指導料が新設されました。改定後の扱いは、地域の審査の考え方も含めて確認してください。<br><!-- 要確認：令和8年度の疑義解釈で問19と同趣旨の問答が再掲されたか（2026-10-21時点で未確認）。口腔機能実地指導料（B001-2-2）への適用の明文は見つけられていない --></li>
         <li>口腔機能管理料は「口腔機能低下症の患者」が対象です（告示 B000-4-3 注1）。口腔機能管理中の患者は、口腔機能管理料の対象になりません。</li>
       </ul>
 
@@ -509,6 +568,11 @@
 
       <h2 id="r8">「基本的な考え方」令和8年3月版で変わった主な点</h2>
       <p>令和8年度の点数表の通知（B000-4-3 口腔機能管理料 通知(1)）では、管理にあたって令和8年3月版の「基本的な考え方」を参考にするよう示されています。令和6年3月版と比べた主な違いは次のとおりです。</p>
+      <div class="cards three" role="group" aria-label="令和8年3月版で変わった主な点">
+        <div class="card"><div class="card-icon" aria-hidden="true">🦷</div><b>咬合力検査</b><ul><li>Oramo2 の Uセンサーが加わった</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">✅</div><b>診断</b><ul><li>機器なしの検査だけでも診断を明記</li></ul></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">🍽️</div><b>全身状態</b><ul><li>身体機能と栄養状態が加わった</li></ul></div>
+      </div>
       <ul>
         <li><strong>7項目の該当基準の数値は変わっていません。</strong></li>
         <li>咬合力検査：375N未満の対象機器に、Oramo2 のUセンサー（bf-センサーシート Uタイプ）が加わった</li>
@@ -519,7 +583,8 @@
       <h2 id="faq">口腔機能低下症の検査についてよくある質問</h2>
       <div class="faq-item">
         <h3>舌圧の基準値は年齢によって変わりますか？</h3>
-        <p>変わりません。「基本的な考え方」では、年齢を区別せず、舌圧30kPa未満を低舌圧としています。本文・記録用紙・管理計画書のいずれも同じ基準です。</p>
+        <p>変わりません。「基本的な考え方」では、年齢を区別せず、舌圧30kPa未満を低舌圧としています。</p>
+      <p>本文・記録用紙・管理計画書のいずれも同じ基準です。</p>
       </div>
       <div class="faq-item">
         <h3>7項目すべての検査をしないと診断できませんか？</h3>
@@ -538,7 +603,8 @@
       <div class="app-box">
         <img src="/kokuken/img/icon.png" alt="口腔機能管理くんのアイコン" width="64" height="64" loading="lazy">
         <div>
-          <p>「口腔機能管理くん」は、歯科医院向けの口腔機能管理アプリです。7項目の検査値を入力すると、この記事で紹介した日本歯科医学会の基準値に照らして該当項目を集計し、レーダーチャートで表示します。検査結果から管理計画書をPDFで作成でき、前回の検査から期間がたった患者さんはホーム画面に一覧で表示されます。</p>
+          <p>「口腔機能管理くん」は、歯科医院向けの口腔機能管理アプリです。7項目の検査値を入力すると、この記事で紹介した日本歯科医学会の基準値に照らして該当項目を集計し、レーダーチャートで表示します。</p>
+      <p>検査結果から管理計画書をPDFで作成でき、前回の検査から期間がたった患者さんはホーム画面に一覧で表示されます。</p>
           <p class="small">iPhone・iPad・Android 対応／月額1,000円・年額9,800円（税込）、すべてのプランに1か月の無料トライアル。※ 記録と書類作成を支援するアプリで、医療機器ではありません。診断は歯科医師が行います。</p>
           <a href="/kokuken/" class="btn-lp">口腔機能管理くんの詳細を見る</a>
         </div>

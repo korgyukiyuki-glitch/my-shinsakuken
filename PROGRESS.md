@@ -573,3 +573,7 @@ docs/kokuken/guide/kouku-kinou-kanri/index.html
 ## 2026-12-01 15:09
 docs/kokuken/guide/kijunchi/index.html
 docs/kokuken/guide/kiroku-yoshi/index.html
+
+## 2026-12-01 15:10
+docs/kokuken/guide/hattatsu-checklist/index.html
+docs/kokuken/guide/kouku-kinou-teikasho/index.html
