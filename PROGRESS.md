@@ -594,3 +594,6 @@ tools/hooks/pre-commit
 
 ## 2026-12-01 18:15
 docs/subkarte/guide/mitsumori-tsukaikata/img/21_sign.jpg
+
+## 2026-12-10 01:07
+docs/subkarte/privacy/index.html
