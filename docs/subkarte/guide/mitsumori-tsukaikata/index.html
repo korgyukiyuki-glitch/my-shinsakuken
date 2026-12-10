@@ -16,7 +16,7 @@
   <meta property="og:image" content="https://medicalcraft-lab.com/subkarte/guide/mitsumori-tsukaikata/img/16_compare.jpg">
   <meta property="og:site_name" content="Medical Craft Laboratory">
   <meta property="article:published_time" content="2026-10-29">
-  <meta property="article:modified_time" content="2026-10-29">
+  <meta property="article:modified_time" content="2026-12-10">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="見積書の使い方──料金マスタの登録から承諾書の署名・成約の記録まで">
   <meta name="twitter:description" content="歯を選んで治療を足すだけで見積書に。比較案、PDF、承諾書の署名と成約の記録まで、実際の画面で10ステップ。">
@@ -32,7 +32,7 @@
       "description": "歯科サブカルテ&コンサルくんで、料金マスタに医院の料金を登録し、歯を選んで治療を足して見積書を作り、値引きと比較案を入れて患者さんに見せ、PDFを出し、承諾書に電子サインをもらって成約を記録し、見積もりの状況と実績を見るまでを、実際の画面で説明します。",
       "inLanguage": "ja",
       "datePublished": "2026-10-29",
-      "dateModified": "2026-10-29",
+      "dateModified": "2026-12-10",
       "image": "https://medicalcraft-lab.com/subkarte/guide/mitsumori-tsukaikata/img/16_compare.jpg",
       "mainEntityOfPage": "https://medicalcraft-lab.com/subkarte/guide/mitsumori-tsukaikata/",
       "author": {
@@ -275,6 +275,8 @@
     .flow-steps small { display: block; font-size: 11.5px; color: var(--ink-faint); line-height: 1.6; margin-top: 6px; }
     .flow-steps li:not(:last-child)::after { content: "›"; position: absolute; right: -9px; top: 50%; transform: translateY(-50%); color: var(--rose); font-size: 18px; font-weight: 700; }
     @media (max-width: 720px) { .flow-steps { grid-template-columns: 1fr; gap: 8px; } .flow-steps li { text-align: left; padding: 10px 14px; display: flex; gap: 12px; align-items: baseline; } .flow-steps li::before { margin: 0; } .flow-steps b { display: inline; } .flow-steps small { display: inline; margin: 0 0 0 auto; } .flow-steps li:not(:last-child)::after { content: none; } }
+    .flow-steps.three { grid-template-columns: repeat(3, 1fr); }
+    @media (max-width: 720px) { .flow-steps.three { grid-template-columns: 1fr; } }
     .sheet { background: #fffdf8; border: 1px solid var(--rule); border-radius: 6px; box-shadow: 0 10px 28px rgba(29, 29, 27, 0.08); padding: 22px 22px 8px; margin: 24px 0 8px; }
     .sheet-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--ink); padding-bottom: 8px; margin-bottom: 14px; }
     .sheet-head b { font-family: var(--serif); font-size: 20px; letter-spacing: 0.3em; }
@@ -327,7 +329,7 @@
       <div class="byline">
         <span><strong>執筆・監修：歯科医師 和泉龍之介（Medical Craft Lab）</strong></span>
         <span>公開日 <time datetime="2026-10-29">2026年10月29日</time></span>
-        <span>最終更新日 <time datetime="2026-10-29">2026年10月29日</time></span>
+        <span>最終更新日 <time datetime="2026-12-10">2026年12月10日</time></span>
       </div>
 
       <p>「歯科サブカルテ&amp;コンサルくん」の見積書の作り方を、実際の画面で順に説明します。最初に医院の料金を一度入れておけば、あとは<strong>歯を選んで治療を足すだけ</strong>で、歯式の図が入った見積書になります。</p>
@@ -336,9 +338,9 @@
       <div class="summary">
         <span class="kicker">POINTS — この記事の要点</span>
         <ul>
-          <li>最初に<strong>料金マスタ</strong>へ医院の料金を入れる。ブリッジは支台とポンティックの単価を別々に持てる</li>
+          <li>最初に<strong>料金マスタ</strong>へ医院の料金を入れる。<a href="#bridge">ブリッジ</a>は支台とポンティックの単価を別々に持てる</li>
           <li>見積書は<strong>歯を選ぶ → 料金表から治療を選ぶ</strong>だけ。値引きは金額でも％でも入れられる</li>
-          <li>インプラントとブリッジのように、<strong>比べたい案を最大3つ</strong>まで並べられる。患者さんへの比較表示は保存しなくても出せる</li>
+          <li>インプラントとブリッジのように、<strong>比べたい案を最大3つ</strong>まで並べられる。<br>患者さんへの比較表示は保存しなくても出せる</li>
           <li>保存した見積書から<strong>見積承諾書</strong>を作り、患者さんに署名してもらうと、その案が自動で<strong>「成約」</strong>として記録される</li>
           <li>「見積もりの状況」で未確定の見積もりを追い、「実績」で成約率と金額を治療別・担当者別に見られる</li>
         </ul>
@@ -352,11 +354,12 @@
           <li><a href="#step3">治療名と有効期限を入れる</a></li>
           <li><a href="#step4">歯を選んで、料金表から治療を足す</a></li>
           <li><a href="#step5">値引きを入れる</a></li>
-          <li><a href="#step6">比較案を足す（例：ブリッジ）</a></li>
+          <li><a href="#step6">比較案を足す</a></li>
           <li><a href="#step7">担当者を入れて、患者さんに見せる</a></li>
           <li><a href="#step8">PDF を確かめて、保存する</a></li>
           <li><a href="#step9">承諾書に署名をもらい、成約を記録</a></li>
           <li><a href="#step10">見積もりの状況と実績を見る</a></li>
+          <li><a href="#bridge">ブリッジの見積もりを作る</a></li>
           <li><a href="#faq">よくある質問</a></li>
         </ol>
       </nav>
@@ -382,18 +385,7 @@
       <p>カテゴリは、「インプラント」「矯正」「精密根管治療」「補綴・修復」「補綴（ブリッジ）」「ホワイトニング」「歯周・衛生管理」「その他」の8つです。<span class="key">⇅ 並べ替え</span> で、カテゴリの中の順番を変えられます。</p>
       <p><span class="key">よくある項目セット</span> を押すと、よく使う項目がまとめて入ります。<strong>金額は空（「¥未設定」）</strong>で入るので、医院の金額を入れてから使ってください。</p>
 
-      <h3>ブリッジは、支台とポンティックの単価を別々に入れる</h3>
-      <p>カテゴリを「補綴（ブリッジ）」にすると、金額の欄が<strong>支台単価</strong>と<strong>ポンティック単価</strong>の2つになります。ポンティック単価を空にすると、支台と同じ単価で計算します。</p>
-      <div class="shots">
-        <figure class="shot">
-          <a href="img/04_pm_bridge.jpg" target="_blank" rel="noopener"><img src="img/04_pm_bridge.jpg" alt="料金マスタの補綴・修復と補綴（ブリッジ）のカテゴリ。ラミネートベニアとセラミッククラウンは未設定、ブリッジは支台115,000円とポンティック115,000円" width="758" height="436" loading="lazy"></a>
-          <figcaption>金額が空の項目は「¥未設定」と出ます</figcaption>
-        </figure>
-        <figure class="shot">
-          <a href="img/05_pm_bridge_edit.jpg" target="_blank" rel="noopener"><img src="img/05_pm_bridge_edit.jpg" alt="ブリッジの項目の編集画面。支台単価とポンティック単価の2つの欄" width="758" height="518" loading="lazy"></a>
-          <figcaption>ブリッジの編集。単価の欄が2つになります</figcaption>
-        </figure>
-      </div>
+      <p>ブリッジは、支台とポンティックの単価を別々に入れられます。入れ方は「<a href="#bridge">ブリッジの見積もりを作る</a>」で説明します。</p>
       <p>使わなくなった項目は、編集画面の <span class="key">アーカイブ（隠す）</span> で一覧から隠せます。隠した項目はあとで戻せます。</p>
       <p><span class="key">完全に削除</span> は元に戻せません。どちらを押しても、<strong>作り終えた見積書の金額は変わりません</strong>。</p>
 
@@ -473,25 +465,18 @@
       </figure>
       <p>合計の上には、選んだ歯に色が付いた歯式の図が出ます。この図は、比較表示と PDF にも入ります。</p>
 
-      <h2 id="step6"><span class="step-head"><span class="step-no">STEP 6</span>比較案を足す（例：ブリッジ）</span></h2>
+      <h2 id="step6"><span class="step-head"><span class="step-no">STEP 6</span>比較案を足す</span></h2>
       <p class="lead">インプラントとブリッジのように、別の治療方法を並べて見せられます。</p>
+      <ol class="flow-steps three">
+        <li><b>案1</b><small>例：インプラント</small></li>
+        <li><b>案2を足す</b><small>例：ブリッジ</small></li>
+        <li><b>比較表示</b><small>STEP 7</small></li>
+      </ol>
       <ol class="do">
         <li>案1の枠の下の <span class="key">＋ 比較案を追加（最大3案）</span> を押します。赤い枠の「案2」ができます。</li>
-        <li>案2でも <span class="key">🦷 歯を選んで治療を追加</span> を押し、ブリッジにする歯（例：右下5・6・7）を選びます。</li>
-        <li>カテゴリ <span class="key">補綴（ブリッジ）</span> から <strong>ブリッジ</strong> にチェックを入れて、明細に追加します。</li>
-        <li>明細に並んだ歯のうち、<strong>ポンティック（ダミー）にする歯を押します</strong>。「右下6（ポ）」のように変わり、金額がポンティック単価で計算されます。</li>
+        <li>案2でも、STEP 4 と同じように歯と治療を足します。<br>ブリッジを入れるときは「<a href="#bridge">ブリッジの見積もりを作る</a>」の手順です。</li>
+        <li>要らなくなった案は、枠の右上のごみ箱で消せます。</li>
       </ol>
-      <div class="shots">
-        <figure class="shot">
-          <a href="img/13_bridge_pick.jpg" target="_blank" rel="noopener"><img src="img/13_bridge_pick.jpg" alt="選んだ歯3本に割り当てる治療の選択。補綴（ブリッジ）のカテゴリでブリッジにチェック" width="758" height="245" loading="lazy"></a>
-          <figcaption>3本を選んで、ブリッジを割り当てます</figcaption>
-        </figure>
-        <figure class="shot">
-          <a href="img/14_bridge.jpg" target="_blank" rel="noopener"><img src="img/14_bridge.jpg" alt="案2のブリッジの明細。1装置、右下7、右下6（ポ）、右下5、支台単価とポンティック単価、合計345,000円" width="758" height="364" loading="lazy"></a>
-          <figcaption>ブリッジは1装置として、まとめて1行になります</figcaption>
-        </figure>
-      </div>
-      <p><span class="key">ブリッジ解除</span> を押すと、ブリッジとしての計算をやめて、「支台単価 × 選んだ歯の本数」の1行になります（ポンティック単価が違うときは、合計も変わります）。案は3つまで足せて、要らなくなった案は枠の右上のごみ箱で消せます。</p>
 
       <h2 id="step7"><span class="step-head"><span class="step-no">STEP 7</span>担当者を入れて、患者さんに見せる</span></h2>
       <p class="lead">見積書を出す人を入れて、患者さん向けの比較画面を開きます。</p>
@@ -589,6 +574,46 @@
       </div>
       <p>成約率は「成約 ÷（成約＋見送り）」で、未確定は入れずに計算します。期間は<strong>見積書の発行日</strong>で数えるので、先月出した見積もりが今月成約した分は「先月」に入ります。</p>
       <p>間違えて成約や見送りを押したときは、「見積もりの状況」の下の「最近の処理」から <span class="key">↩ 未確定に戻す</span> を押します。「最近の処理」には、直近の10件が出ます。</p>
+
+      <h2 id="bridge">ブリッジの見積もりを作る</h2>
+      <p class="lead">ブリッジは、支台とポンティック（ダミー）の歯を合わせて、1装置として見積もります。</p>
+      <p>単価は支台とポンティックで別々に持てます。案1にも、比較案にも入れられます。</p>
+
+      <h3>料金マスタに、単価を2つ入れる</h3>
+      <ol class="do">
+        <li>料金マスタの <span class="key">＋ 項目を追加</span> を押し、カテゴリを <span class="key">補綴（ブリッジ）</span> にします。</li>
+        <li>金額の欄が<strong>支台単価</strong>と<strong>ポンティック単価</strong>の2つになります。どちらも1本あたりの金額を入れます。<br>ポンティック単価を空にすると、支台と同じ単価で計算します。</li>
+        <li>材質で金額が違うときは、「ジルコニアブリッジ」「メタルボンドブリッジ」のように項目を分けて足します。</li>
+      </ol>
+      <div class="shots">
+        <figure class="shot">
+          <a href="img/04_pm_bridge.jpg" target="_blank" rel="noopener"><img src="img/04_pm_bridge.jpg" alt="料金マスタの補綴・修復と補綴（ブリッジ）のカテゴリ。ラミネートベニアとセラミッククラウンは未設定、ブリッジは支台115,000円とポンティック115,000円" width="758" height="436" loading="lazy"></a>
+          <figcaption>料金マスタの「補綴（ブリッジ）」</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="img/05_pm_bridge_edit.jpg" target="_blank" rel="noopener"><img src="img/05_pm_bridge_edit.jpg" alt="ブリッジの項目の編集画面。支台単価とポンティック単価の2つの欄" width="758" height="518" loading="lazy"></a>
+          <figcaption>ブリッジの編集。単価の欄が2つになります</figcaption>
+        </figure>
+      </div>
+
+      <h3>見積書に入れる</h3>
+      <ol class="do">
+        <li>案の枠の <span class="key">🦷 歯を選んで治療を追加</span> を押し、<strong>支台とポンティックの歯を全部</strong>選びます（例：右下5・6・7）。</li>
+        <li><span class="key">この歯に治療を割り当てる</span> を押し、カテゴリ <span class="key">補綴（ブリッジ）</span> から使う項目にチェックを入れて、明細に追加します。</li>
+        <li>明細に並んだ歯のうち、<strong>ポンティックにする歯を押します</strong>。<br>「右下6（ポ）」のように変わり、その歯はポンティック単価で計算されます。</li>
+      </ol>
+      <div class="shots">
+        <figure class="shot">
+          <a href="img/13_bridge_pick.jpg" target="_blank" rel="noopener"><img src="img/13_bridge_pick.jpg" alt="選んだ歯3本に割り当てる治療の選択。補綴（ブリッジ）のカテゴリでブリッジにチェック" width="758" height="245" loading="lazy"></a>
+          <figcaption>3本を選んで、ブリッジを割り当てます</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="img/14_bridge.jpg" target="_blank" rel="noopener"><img src="img/14_bridge.jpg" alt="案2のブリッジの明細。1装置、右下7、右下6（ポ）、右下5、支台単価とポンティック単価、合計345,000円" width="758" height="364" loading="lazy"></a>
+          <figcaption>ブリッジは1装置として、まとめて1行になります</figcaption>
+        </figure>
+      </div>
+      <p>金額は「支台単価 × 支台の本数 ＋ ポンティック単価 × ポンティックの本数」です。PDF の明細は「1装置」の1行で、支台とポンティックの単価が違うときは、本数と単価が品名の下に出ます。</p>
+      <p><span class="key">ブリッジ解除</span> を押すと、ブリッジとしての計算をやめて、「支台単価 × 選んだ歯の本数」の1行になります。ポンティック単価が違うときは、合計も変わります。</p>
 
       <h2 id="faq">よくある質問</h2>
       <div class="faq-item">
