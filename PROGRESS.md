@@ -608,3 +608,6 @@ docs/subkarte/guide/mitsumori-tsukaikata/index.html
 docs/perio/privacy/index.html
 docs/perio/support/index.html
 docs/perio/terms/index.html
+
+## 2026-12-14 13:33
+docs/index.html
