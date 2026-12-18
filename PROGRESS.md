@@ -618,3 +618,7 @@ docs/subkarte/guide/doui-denshika/img/consent_form.jpg
 docs/subkarte/guide/doui-denshika/img/signed.jpg
 docs/subkarte/guide/doui-denshika/index.html
 docs/subkarte/guide/index.html
+
+## 2026-12-18 17:08
+docs/subkarte/index.html
+docs/subkarte/support/index.html
