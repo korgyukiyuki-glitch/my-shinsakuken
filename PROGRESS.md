@@ -622,3 +622,6 @@ docs/subkarte/guide/index.html
 ## 2026-12-18 17:08
 docs/subkarte/index.html
 docs/subkarte/support/index.html
+
+## 2026-12-18 17:37
+docs/subkarte/support/index.html
