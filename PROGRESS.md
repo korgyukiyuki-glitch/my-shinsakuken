@@ -625,3 +625,22 @@ docs/subkarte/support/index.html
 
 ## 2026-12-18 17:37
 docs/subkarte/support/index.html
+
+## 2026-12-18 17:46
+docs/sitemap.xml
+docs/subkarte/guide/index.html
+docs/subkarte/guide/monshin-tsukaikata/img/01_home.jpg
+docs/subkarte/guide/monshin-tsukaikata/img/02_patients.jpg
+docs/subkarte/guide/monshin-tsukaikata/img/03_new.jpg
+docs/subkarte/guide/monshin-tsukaikata/img/04_templates.jpg
+docs/subkarte/guide/monshin-tsukaikata/img/05_template_edit.jpg
+docs/subkarte/guide/monshin-tsukaikata/img/06_sheet.jpg
+docs/subkarte/guide/monshin-tsukaikata/img/07_q7.jpg
+docs/subkarte/guide/monshin-tsukaikata/img/08_patientmode.jpg
+docs/subkarte/guide/monshin-tsukaikata/img/09_handover.jpg
+docs/subkarte/guide/monshin-tsukaikata/img/10_fill.jpg
+docs/subkarte/guide/monshin-tsukaikata/img/11_pin.jpg
+docs/subkarte/guide/monshin-tsukaikata/img/12_interrupt.jpg
+docs/subkarte/guide/monshin-tsukaikata/index.html
+docs/subkarte/img/s-monshin.jpg
+docs/subkarte/index.html
