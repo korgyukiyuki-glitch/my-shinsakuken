@@ -611,3 +611,10 @@ docs/perio/terms/index.html
 
 ## 2026-12-14 13:33
 docs/index.html
+
+## 2026-12-18 14:38
+docs/sitemap.xml
+docs/subkarte/guide/doui-denshika/img/consent_form.jpg
+docs/subkarte/guide/doui-denshika/img/signed.jpg
+docs/subkarte/guide/doui-denshika/index.html
+docs/subkarte/guide/index.html
