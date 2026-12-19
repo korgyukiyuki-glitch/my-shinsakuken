@@ -644,3 +644,35 @@ docs/subkarte/guide/monshin-tsukaikata/img/12_interrupt.jpg
 docs/subkarte/guide/monshin-tsukaikata/index.html
 docs/subkarte/img/s-monshin.jpg
 docs/subkarte/index.html
+
+## 2026-12-19 09:22
+docs/otasuke/guide/hajimekata/index.html
+docs/otasuke/guide/kanri-keikakusho/img/k1_phrases.jpg
+docs/otasuke/guide/kanri-keikakusho/img/k2_entry.jpg
+docs/otasuke/guide/kanri-keikakusho/img/k3_denture.jpg
+docs/otasuke/guide/kanri-keikakusho/img/k3_top.jpg
+docs/otasuke/guide/kanri-keikakusho/img/k4_policy.jpg
+docs/otasuke/guide/kanri-keikakusho/img/k5_list.jpg
+docs/otasuke/guide/kanri-keikakusho/img/k5_save.jpg
+docs/otasuke/guide/kanri-keikakusho/img/k6_paper.jpg
+docs/otasuke/guide/kanri-keikakusho/img/k7_carry.jpg
+docs/otasuke/guide/kanri-keikakusho/index.html
+docs/otasuke/guide/setsumeisho/index.html
+docs/otasuke/index.html
+docs/sitemap.xml
+
+## 2026-12-19 09:22
+docs/otasuke/guide/hajimekata/index.html
+docs/otasuke/guide/kanri-keikakusho/img/k1_phrases.jpg
+docs/otasuke/guide/kanri-keikakusho/img/k2_entry.jpg
+docs/otasuke/guide/kanri-keikakusho/img/k3_denture.jpg
+docs/otasuke/guide/kanri-keikakusho/img/k3_top.jpg
+docs/otasuke/guide/kanri-keikakusho/img/k4_policy.jpg
+docs/otasuke/guide/kanri-keikakusho/img/k5_list.jpg
+docs/otasuke/guide/kanri-keikakusho/img/k5_save.jpg
+docs/otasuke/guide/kanri-keikakusho/img/k6_paper.jpg
+docs/otasuke/guide/kanri-keikakusho/img/k7_carry.jpg
+docs/otasuke/guide/kanri-keikakusho/index.html
+docs/otasuke/guide/setsumeisho/index.html
+docs/otasuke/index.html
+docs/sitemap.xml
